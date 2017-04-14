@@ -18,7 +18,7 @@
 
 ...
 
-![EAP do Projeto Doc&Code](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png)
+[![EAP do Projeto Doc&Code](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png)
 
 ### Pesquisa Preliminar
 
