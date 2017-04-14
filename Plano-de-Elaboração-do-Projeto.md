@@ -2,7 +2,7 @@
 	- <sub>[Pesquisa Preliminar](#pesquisa-preliminar)</sub>
 		- <sub>[Técnicas de Verificação de Conformidade entre Documentação e Código](#técnicas-de-verificação-de-conformidade-entre-documentação-e-código)</sub>
 		- <sub>[Técnicas de Validação de Conformidade entre Documentação e Código](#técnicas-de-validação-de-conformidade-entre-documentação-e-código)</sub>
-		- <sub>[Processos de Verificação e Validação de Conformidade entre Documentação e Código](#processos-de-verificação-e-validação-de-conformidade-entre-documentao-e-código)</sub>
+		- <sub>[Processos de Verificação e Validação de Conformidade entre Documentação e Código](#processos-de-verifica%C3%A7%C3%A3o-e-valida%C3%A7%C3%A3o-de-conformidade-entre-documenta%C3%A7%C3%A3o-e-c%C3%B3digo)</sub>
 	- <sub>[Análise AS-IS](#análise-as-is)</sub>
 		- <sub>[Processos e Técnicas de Verificação nos Grupos de GPP/MDS](#processos-e-técnicas-de-verificação-nos-grupos-de-gppmds)</sub>
 		- <sub>[Processos e Técnicas de Validação nas Disciplinas de GPP/MDS](#processos-e-técnicas-de-validação-nas-disciplinas-de-gppmds)</sub>
