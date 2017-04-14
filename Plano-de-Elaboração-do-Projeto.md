@@ -36,11 +36,19 @@
 
 ### Análise AS-IS
 
+[![Entregas de Análise AS-IS](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_2.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_2.png)
+
+	Figura 3: Entregas de Análise AS-IS
+
 #### Processos e Técnicas de Verificação nos Grupos de GPP/MDS
 
 #### Processos e Técnicas de Validação nas Disciplinas de GPP/MDS
 
 ### Confecção TO-BE
+
+[![Entregas de Confecção TO-BE](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_3.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_3.png)
+
+	Figura 3: Entregas de Confecção TO-BE
 
 #### Lista de Técnicas à Adotar
 
@@ -49,6 +57,10 @@
 #### Definição do Processo
 
 ### Definição de Ferramentas
+
+[![Entregas de Definição de Ferramentas](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_4.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_4.png)
+
+	Figura 4: Entregas de Definição de Ferramentas
 
 #### Catálogo de Funcionalidades Nativas do GitHub
 
@@ -59,6 +71,10 @@
 #### Formalização do Processo com Ferramentas
 
 ### Aplicação do Processo TO-BE
+
+[![Entregas de Aplicação do Processo TO-BE](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_5.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_5.png)
+
+	Figura 5: Entregas de Aplicação do Processo TO-BE
 
 #### Edital de Grupos Voluntários
 
@@ -81,5 +97,3 @@
 ### Épicos
 
 ### Tarefas
-
-## Ferramentas
