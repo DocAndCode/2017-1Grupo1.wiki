@@ -30,7 +30,7 @@
 
 # Plano de Elaboração do Projeto
 
-O presente documento descreve o planejamento do projeto **Doc&Code** de forma generalista ao longo de todo o ciclo de vida e com alto teor de detalhes para o estado atual do planejamento do projeto. Os estados do planejamento do projeto são definidos de acordo com a fase atual do projeto.
+O presente documento descreve o planejamento do projeto **Doc&Code** de forma generalista ao longo de todo o ciclo de vida e com alto teor de detalhes para o estado atual do planejamento do projeto. Os estados do planejamento do projeto são definidos de acordo com a fase atual do projeto. A fase de elicitação não é contemplada neste documento.
 
 O estado atual do planejamento é [Pesquisa Preliminar](#pesquisa-preliminar), datado em `14/04/2017`. O responsável pela manutenção deste documento é [Jonathan Moraes](https://github.com/arkye).
 
@@ -55,11 +55,18 @@ A Estrutura Analítica do Projeto (EAP) é um artefato que subdivide entregas do
 
 ### Pesquisa Preliminar
 
+Fase contemplada para a primeira entrega do projeto, tem por objetivo criar insumos teóricos e técnicos acerca de técnicas, estudos e processos que tangenciam a verificação e validação de conformidade entre documentação e código de _software_. A [Figura 2](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_1.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_1.png) descreve as principais entregas desta fase. São elas:
+1. [Técnicas de Verificação de Conformidade entre Documentação e Código](#técnicas-de-verificação-de-conformidade-entre-documentação-e-código): Catálogo de artigos que contemplam o enunciado e faz parte do contexto do projeto;
+1. [Técnicas de Validação de Conformidade entre Documentação e Código](#técnicas-de-validação-de-conformidade-entre-documentação-e-código): Catálogo de artigos que contemplam o enunciado e faz parte do contexto do projeto;
+1. [Processos de Verificação e Validação de Conformidade entre Documentação e Código](#processos-de-verificação-e-validação-de-conformidade-entre-documentação-e-código): Catálogo de artigos e documentos de projetos e processos que contemplam o enunciado e fazem parte do contexto do projeto;
+
 [![Entregas de Pesquisa Preliminar](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_1.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_1.png)
 
 	Figura 2: Entregas de Pesquisa Preliminar
 
 #### Técnicas de Verificação de Conformidade entre Documentação e Código
+
+Tal entrega tem por objetivo documentar técnicas de verificação de conformidade entre documentação e código encontradas na comunidade acadêmica internacional. Tal catálogo estará disponível na Wiki do projeto, na página [Cátalogo de Técnicas de Verificação](/catálogo-de-técnicas-de-verificação).
 
 #### Técnicas de Validação de Conformidade entre Documentação e Código
 
