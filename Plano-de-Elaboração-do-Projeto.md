@@ -6,19 +6,19 @@
 	- <sub>[Análise AS-IS](#análise-as-is)</sub>
 		- <sub>[Processos e Técnicas de Verificação nos Grupos de GPP/MDS](#processos-e-técnicas-de-verificação-nos-grupos-de-gppmds)</sub>
 		- <sub>[Processos e Técnicas de Validação nas Disciplinas de GPP/MDS](#processos-e-técnicas-de-validação-nas-disciplinas-de-gppmds)</sub>
-	- <sub>[Confecção TO-BE](#confeco-to-be)</sub>
-		- <sub>[Lista de Técnicas à Adotar](#lista-de-tcnicas-adotar)</sub>
-		- <sub>[Definição dos Papéis](#definio-dos-papis)</sub>
-		- <sub>[Definição do Processo](#definio-do-processo)</sub>
-	- <sub>[Definição de Ferramentas](#definio-de-ferramentas)</sub>
-		- <sub>[Catálogo de Funcionalidades Nativas do GitHub](#catlogo-de-funcionalidades-nativas-do-github)</sub>
-		- <sub>[Catálogo de Funcionalidades de Extensões do GitHub](#catlogo-de-funcionalidades-de-extenses-do-github)</sub>
-		- <sub>[Lista de Ferramentas para Atividades do Processo](#lista-de-ferramentas-para-atividades-do-processo)</sub>
-		- <sub>[Formalização do Processo com Ferramentas](#formalizao-do-processo-com-ferramentas)</sub>
-	- <sub>[Aplicação do Processo TO-BE](#aplicao-do-processo-to-be)</sub>
-		- <sub>[Edital de Grupos Voluntários](#edital-de-grupos-voluntrios)</sub>
-		- <sub>[Métricas da Aplicação do GQM do Processo](#mtricas-da-aplicao-do-gqm-do-processo)</sub>
-		- <sub>[Formalização dos Resultados](#formalizao-dos-resultados)</sub>
+	- <sub>Confecção TO-BE</sub>
+		- <sub>Lista de Técnicas à Adotar</sub>
+		- <sub>Definição dos Papéis</sub>
+		- <sub>Definição do Processo</sub>
+	- <sub>Definição de Ferramentas</sub>
+		- <sub>Catálogo de Funcionalidades Nativas do GitHub</sub>
+		- <sub>Catálogo de Funcionalidades de Extensões do GitHub</sub>
+		- <sub>Lista de Ferramentas para Atividades do Processo</sub>
+		- <sub>Formalização do Processo com Ferramentas</sub>
+	- <sub>Aplicação do Processo TO-BE</sub>
+		- <sub>Edital de Grupos Voluntários</sub>
+		- <sub>Métricas da Aplicação do GQM do Processo</sub>
+		- <sub>Formalização dos Resultados</sub>
 - <sub>[Processo de Desenvolvimento do Projeto](#processo-de-desenvolvimento-do-projeto)</sub>
 	- <sub>[Papéis](#papis)</sub>
 	- <sub>[Atividades](#atividades)</sub>
