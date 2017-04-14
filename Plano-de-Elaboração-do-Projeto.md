@@ -1,32 +1,32 @@
-1. <sub>[Estrutura Analítica do Projeto](#estrutura-analítica-do-projeto)</sub>
-	1. <sub>[Pesquisa Preliminar](#pesquisa-preliminar)</sub>
-		1. <sub>[Técnicas de Verificação de Conformidade entre Documentação e Código](#tcnicas-de-verificao-de-conformidade-entre-documentao-e-cdigo)</sub>
-		1. <sub>[Técnicas de Validação de Conformidade entre Documentação e Código](#tcnicas-de-validao-de-conformidade-entre-documentao-e-cdigo)</sub>
-		1. <sub>[Processos de Verificação e Validação de Conformidade entre Documentação e Código](#processos-de-verificao-e-validao-de-conformidade-entre-documentao-e-cdigo)</sub>
-	1. <sub>[Análise AS-IS](#anlise-as-is)</sub>
-		1. <sub>[Processos e Técnicas de Verificação nos Grupos de GPP/MDS](#processos-e-tcnicas-de-verificao-nos-grupos-de-gppmds)</sub>
-		1. <sub>[Processos e Técnicas de Validação nas Disciplinas de GPP/MDS](#processos-e-tcnicas-de-validao-nas-disciplinas-de-gppmds)</sub>
-	1. <sub>[Confecção TO-BE](#confeco-to-be)</sub>
-		1. <sub>[Lista de Técnicas à Adotar](#lista-de-tcnicas-adotar)</sub>
-		1. <sub>[Definição dos Papéis](#definio-dos-papis)</sub>
-		1. <sub>[Definição do Processo](#definio-do-processo)</sub>
-	1. <sub>[Definição de Ferramentas](#definio-de-ferramentas)</sub>
-		1. <sub>[Catálogo de Funcionalidades Nativas do GitHub](#catlogo-de-funcionalidades-nativas-do-github)</sub>
-		1. <sub>[Catálogo de Funcionalidades de Extensões do GitHub](#catlogo-de-funcionalidades-de-extenses-do-github)</sub>
-		1. <sub>[Lista de Ferramentas para Atividades do Processo](#lista-de-ferramentas-para-atividades-do-processo)</sub>
-		1. <sub>[Formalização do Processo com Ferramentas](#formalizao-do-processo-com-ferramentas)</sub>
-	1. <sub>[Aplicação do Processo TO-BE](#aplicao-do-processo-to-be)</sub>
-		1. <sub>[Edital de Grupos Voluntários](#edital-de-grupos-voluntrios)</sub>
-		1. <sub>[Métricas da Aplicação do GQM do Processo](#mtricas-da-aplicao-do-gqm-do-processo)</sub>
-		1. <sub>[Formalização dos Resultados](#formalizao-dos-resultados)</sub>
-1. <sub>[Processo de Desenvolvimento do Projeto](#processo-de-desenvolvimento-do-projeto)</sub>
-	1. <sub>[Papéis](#papis)</sub>
-	1. <sub>[Atividades](#atividades)</sub>
-1. <sub>[Roadmap](#roadmap)</sub>
-	1. <sub>[Marcos do Projeto](#marcos-do-projeto)</sub>
-1. <sub>[Project Backlog](#project-backlog)</sub>
-	1. <sub>[Épicos](#picos)</sub>
-	1. <sub>[Tarefas](#tarefas)</sub>
+- <sub>[Estrutura Analítica do Projeto](#estrutura-analítica-do-projeto)</sub>
+	- <sub>[Pesquisa Preliminar](#pesquisa-preliminar)</sub>
+		- <sub>[Técnicas de Verificação de Conformidade entre Documentação e Código](#técnicas-de-verificação-de-conformidade-entre-documentação-e-código)</sub>
+		- <sub>[Técnicas de Validação de Conformidade entre Documentação e Código](#técnicas-de-validação-de-conformidade-entre-documentação-e-código)</sub>
+		- <sub>[Processos de Verificação e Validação de Conformidade entre Documentação e Código](#processos-de-verificação-e-validação-de-conformidade-entre-documentao-e-código)</sub>
+	- <sub>[Análise AS-IS](#análise-as-is)</sub>
+		- <sub>[Processos e Técnicas de Verificação nos Grupos de GPP/MDS](#processos-e-técnicas-de-verificação-nos-grupos-de-gppmds)</sub>
+		- <sub>[Processos e Técnicas de Validação nas Disciplinas de GPP/MDS](#processos-e-técnicas-de-validação-nas-disciplinas-de-gppmds)</sub>
+	- <sub>[Confecção TO-BE](#confeco-to-be)</sub>
+		- <sub>[Lista de Técnicas à Adotar](#lista-de-tcnicas-adotar)</sub>
+		- <sub>[Definição dos Papéis](#definio-dos-papis)</sub>
+		- <sub>[Definição do Processo](#definio-do-processo)</sub>
+	- <sub>[Definição de Ferramentas](#definio-de-ferramentas)</sub>
+		- <sub>[Catálogo de Funcionalidades Nativas do GitHub](#catlogo-de-funcionalidades-nativas-do-github)</sub>
+		- <sub>[Catálogo de Funcionalidades de Extensões do GitHub](#catlogo-de-funcionalidades-de-extenses-do-github)</sub>
+		- <sub>[Lista de Ferramentas para Atividades do Processo](#lista-de-ferramentas-para-atividades-do-processo)</sub>
+		- <sub>[Formalização do Processo com Ferramentas](#formalizao-do-processo-com-ferramentas)</sub>
+	- <sub>[Aplicação do Processo TO-BE](#aplicao-do-processo-to-be)</sub>
+		- <sub>[Edital de Grupos Voluntários](#edital-de-grupos-voluntrios)</sub>
+		- <sub>[Métricas da Aplicação do GQM do Processo](#mtricas-da-aplicao-do-gqm-do-processo)</sub>
+		- <sub>[Formalização dos Resultados](#formalizao-dos-resultados)</sub>
+- <sub>[Processo de Desenvolvimento do Projeto](#processo-de-desenvolvimento-do-projeto)</sub>
+	- <sub>[Papéis](#papis)</sub>
+	- <sub>[Atividades](#atividades)</sub>
+- <sub>[Roadmap](#roadmap)</sub>
+	- <sub>[Marcos do Projeto](#marcos-do-projeto)</sub>
+- <sub>[Project Backlog](#project-backlog)</sub>
+	- <sub>[Épicos](#picos)</sub>
+	- <sub>[Tarefas](#tarefas)</sub>
 
 # Plano de Elaboração do Projeto
 
