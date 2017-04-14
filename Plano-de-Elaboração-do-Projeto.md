@@ -66,11 +66,15 @@ Fase contemplada para a primeira entrega do projeto, tem por objetivo criar insu
 
 #### Técnicas de Verificação de Conformidade entre Documentação e Código
 
-Tal entrega tem por objetivo documentar técnicas de verificação de conformidade entre documentação e código encontradas na comunidade acadêmica internacional. Tal catálogo estará disponível na Wiki do projeto, na página [Cátalogo de Técnicas de Verificação](/catálogo-de-técnicas-de-verificação).
+Tal entrega tem por objetivo documentar técnicas de verificação de conformidade entre documentação e código encontradas na comunidade acadêmica internacional. Tal catálogo estará disponível na Wiki do projeto, na página [Cátalogo de Técnicas de Verificação](../Catálogo-de-Técnicas-de-Verificação). Tal pesquisa seguirá as diretrizes da [Metodologia do Trabalho Científico](http://www.feevale.br/Comum/midias/8807f05a-14d0-4d5b-b1ad-1538f3aef538/E-book%20Metodologia%20do%20Trabalho%20Cientifico.pdf) (Prodanov, Freitas, 2013). O responsável por gerenciar esta entrega é [Gabriel Araújo](https://github.com/Gabiras12).
 
 #### Técnicas de Validação de Conformidade entre Documentação e Código
 
+Tal entrega tem por objetivo documentar técnicas de validação de conformidade entre documentação e código encontradas na comunidade acadêmica internacional. Tal catálogo estará disponível na Wiki do projeto, na página [Cátalogo de Técnicas de Validação](../Catálogo-de-Técnicas-de-Validação). Tal pesquisa seguirá as diretrizes da [Metodologia do Trabalho Científico](http://www.feevale.br/Comum/midias/8807f05a-14d0-4d5b-b1ad-1538f3aef538/E-book%20Metodologia%20do%20Trabalho%20Cientifico.pdf) (Prodanov, Freitas, 2013). O responsável por gerenciar esta entrega é [Gabriel Araújo](https://github.com/Gabiras12).
+
 #### Processos de Verificação e Validação de Conformidade entre Documentação e Código
+
+Tal entrega tem por objetivo documentar processos de verificação e validação de conformidade entre documentação e código encontradas na comunidade acadêmica internacional e no mercado de Tecnologia da Informação (TI). Tal catálogo estará disponível na Wiki do projeto, na página [Cátalogo de Processos Relacionados](../Catálogo-de-Processos-Relacionados). Tal pesquisa seguirá as diretrizes da [Metodologia do Trabalho Científico](http://www.feevale.br/Comum/midias/8807f05a-14d0-4d5b-b1ad-1538f3aef538/E-book%20Metodologia%20do%20Trabalho%20Cientifico.pdf) (Prodanov, Freitas, 2013). O responsável por gerenciar esta entrega é [Luís Resende](https://github.com/luisfrvilela).
 
 ### Análise AS-IS
 
