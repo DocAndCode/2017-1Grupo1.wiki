@@ -30,23 +30,24 @@
 
 # Plano de Elaboração do Projeto
 
-...
+O presente documento descreve o planejamento do projeto **Doc&Code** de forma generalista ao longo de todo o ciclo de vida e com alto teor de detalhes para o estado atual do planejamento do projeto. Os estados do planejamento do projeto são definidos de acordo com a fase atual do projeto.
 
-...
+O estado atual do planejamento é [Pesquisa Preliminar](#pesquisa-preliminar), datado em `14/04/2017`. O responsável pela manutenção deste documento é [Jonathan Moraes](https://github.com/arkye).
 
-...
-
-...
+Este documento é dívido em quatro seções, são elas:
+1. [Estrutura Analítica do Projeto](#estrutura-analítica-do-projeto): Define as fases e suas respectivas entregas do projeto;
+1. [Processo de Desenvolvimento do Projeto](#processo-de-desenvolvimento-do-projeto): Define as principais atividades iterativas para o desenvolvimento do projeto;
+1. [Roadmap](#roadmap): Define a linha do tempo planejado de entregas para a fase atual do projeto e as posteriores;
+1. [Project Backlog](#project-backlog): Define os principais requisitos do projeto e as tarefas planejadas da fase atual do projeto;
 
 ## Estrutura Analítica do Projeto
 
-...
-
-...
-
-...
-
-...
+A Estrutura Analítica do Projeto (EAP) é um artefato que subdivide entregas do projeto em componentes menores e melhor gerencíaveis. A construção e manutenção da EAP para o contexto do projeto **Doc&Code** segue de acordo com as diretrizes da quinta edição do PMBoK. A [Figura 1](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png) representa a EAP em seu primeiro nível, definido estes de fases. São eles:
+1. [Pesquisa Preliminar](#pesquisa-preliminar): Tal fase tem por objetivo criar insumos teóricos e técnicos acerca de técnicas, estudos e processos que tangenciam a verificação e validação de conformidade entre documentação e código de _software_ para a posterior confecção do processo **Doc&Code**;
+1. [Análise AS-IS](#análise-as--is): Tal fase tem por objetivo mapear os processos e técnicas de verificação de conformidade entre documentação e código de _software_ que são atualmente executados por grupos de alunos durante o desenvolvimento de projetos e do processo e técnicas de validação de conformidade entre documentação e código de _software_ que são atualmente adotados pela equipe docente nas disciplinas de **Gestão de Portifólios e Projetos de _Software_** e **Métodos de Desenvolvimento de _Software_** do curso de **Engenharia de _Software_** da Universidade de Brasília. Tal fase conclui a primeira entrega do projeto;
+1. [Confecção TO-BE](#confecção-to--be): Tal fase tem por objetivo desenvolver processo **Doc&Code**, este que é parte do produto final do projeto;
+1. [Definição de Ferramentas](#definição-de-ferramentas): Tal fase tem por objetivo definir quais ferramentas quais ferramentas irão ser integrados no processo **Doc&Code** parra a primeira aplicação do mesmo. Tal fase conclui a segunda entrega do projeto;
+1. [Aplicação do Processo TO-BE](#aplicação-do-processo-to--be): Tal fase tem por objetivo executar o processo **Doc&Code** e sumarizar os resultados do mesmo. Tal sumarização concluí o produto do projeto. Tal fase conclui o projeto.
 
 [![EAP do Projeto Doc&Code](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png)
 
