@@ -160,9 +160,51 @@ Tal entrega tem por objetivo mapear os diferentes processos e técnicas de valid
 
 ## Processo de Desenvolvimento do Projeto
 
+O processo de desenvolvimento do projeto é feito de acordo com as diretrizes do [Scrum](https://www.scrum.org/resources/what-is-scrum), com pequenas adaptações para melhor execução no contexto deste projeto. As atividades foram concebidas de forma a garantir, também, conformidade com o modelo [Plan-Do-Check-Act](http://asq.org/learn-about-quality/project-planning-tools/overview/pdca-cycle.html) (PDCA) de melhoria de contínua de processo/desenvolvimento.
+
+[![Processo de Desenvolvimento do Projeto](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/VeV_Processo.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/VeV_Processo.png)
+
+	Figura 6: Processo de Desenvolvimento do Projeto
+
 ### Papéis
 
+* **Integrante**: Responsável pelo planejamento, execução e melhoria do processo de desenvolvimento. Responsável pelo desenvolvimento e manutenção dos artefatos produzidos, incluindo requisitos e produtos.
+* **Líder**: Responsável pela organização das reuniões. Responsável pelo controle do planejamento do projeto. Responsável pelo gerenciamento do desenvolvimento do projeto. Responsável pela coleta de métricas da equipe do projeto.
+
 ### Atividades
+
+1. **Planejamento da _Sprint_**: Definido pelo Scrum como uma reunião de planejamento do ciclo fixo de desenvolvimento do projeto (_sprint_), e é o equivalente ao _plan_ do PDCA. Tem por objetivo priorizar os requisitos do projeto de forma a gerar o menor produto viável que satisfaça o planejamento e que permita o avanço linear da equipe no _roadmap_.
+	* Os principais artefatos de entrada são:
+		* [Project Backlog](https://github.com/fga-verival/2017-1Grupo1/issues): Conjunto de requisitos, definidos por tarefas e seus conjuntos que definem marcos (épicos), do projeto. Tal organização é feita inspirada no [SAFe](http://www.scaledagileframework.com/);
+		* Resumo da Retrospectiva da _Sprint_ Passada: _feedbacks_ fornecidos pela equipe no término da _sprint_ anterior.
+	* O principal artefato de saída é:
+		* [Sprint Backlog](https://github.com/fga-verival/2017-1Grupo1/issues#boards): Conjunto de tarefas priorizadas durante o planejamento da _sprint_.
+1. **Execução da _Sprint_**: Realização das tarefas definidas durante o planejamento da _sprint_ durante o período fixado, e é o equivalente ao _do_ do PDCA. Tem por objetivo realizar a evolução incremental do projeto de forma sistemática e linear.
+	* O principal artefato de entrada é:
+		* [Sprint Backlog](https://github.com/fga-verival/2017-1Grupo1/issues#boards): Conjunto de tarefas priorizadas durante o planejamento da _sprint_.
+	* A saída consiste em um conjunto de atualizações de artefatos no [repositório do projeto](https://github.com/fga-verival/2017-1Grupo1) e na [Wiki do projeto](https://github.com/fga-verival/2017-1Grupo1/wiki), de forma que tais artefatos definam ou auxiliem na definição do processo **Doc&Code**.
+1. **Gerenciamento da _Sprint_**: Monitoramento da atividade de de execução da _Sprint_. Tem por objetivo coletar informações e métricas que auxiliem na melhoria contínua do processo do desenvolvimento do projeto.
+	* Os principais artefatos de entrada são:
+		* [Sprint Backlog](https://github.com/fga-verival/2017-1Grupo1/issues#boards): Conjunto de tarefas priorizadas durante o planejamento da _sprint_;
+		* [Project Burndown](https://github.com/fga-verival/2017-1Grupo1/wiki#reports?report=burndown): Gráfico que estabelece o quanto do planejado foi realizado e o quanto resta realizar (no contexto do projeto como um todo);
+		* _Feedbacks_ do estado de desenvolvimento das tarefas: Através do canal principal de comunicação, os integrantes informam o estado atual das tarefas. Tais informações auxiliam o líder a tomar decisões de mitigação de riscos durante a _sprint_;
+		* Atualizações dos checklists das tarefas: Através das tarefas contidas no _backlog_ da _sprint_, os integrantes sinalizam quais sub-tarefas já foram realizadas. Tais atualizações auxiliam o líder a tomar decisões de mitigação de riscos durante a _sprint_;
+	* Os principais artefatos de saída são:
+		* [Project Burndown](https://github.com/fga-verival/2017-1Grupo1/wiki#reports?report=burndown): Gráfico que estabelece o quanto do planejado foi realizado e o quanto resta realizar (no contexto do projeto como um todo);
+		* [Sprint Backlog](https://github.com/fga-verival/2017-1Grupo1/issues#boards): Conjunto de tarefas priorizadas durante o planejamento da _sprint_;
+1. **Revisão da _Sprint_**: Definido pelo Scrum como reunião de validação do desenvolvimento realizado durante a _sprint_, e é o equivalente ao _check_ do PDCA. Tem por objetivo mensurar qualitativamente os insumos/artefatos desenvolvidos. Professores e monitores poderão participar como validadores durante a revisão da _sprint_.
+	* A entrada consiste em um conjunto de atualizações de artefatos no [repositório do projeto](https://github.com/fga-verival/2017-1Grupo1) e na [Wiki do projeto](https://github.com/fga-verival/2017-1Grupo1/wiki);
+	* A saída consiste em _feedbacks_ dos envolvidos acerca dos artefatos e das tarefas.
+1. **Retrospectiva da _Sprint_**: Definido pelo Scrum como reunião de verificação e validação do processo de desenvolvimento e do próprio desenvolvimento realizado durante a _sprint_, e é o equivalente ao _act_ do PDCA. Tem por objetivo definir potenciais de mudanças e melhorias no processo de desenvolvimento, e na atualização do _project backlog_.
+	* Os principais artefatos de entrada são:
+		* [Sprint Backlog](https://github.com/fga-verival/2017-1Grupo1/issues#boards): Conjunto de tarefas priorizadas durante o planejamento da _sprint_;
+		* [Project Backlog](https://github.com/fga-verival/2017-1Grupo1/issues): Conjunto de requisitos, definidos por tarefas e seus conjuntos que definem marcos (épicos), do projeto. Tal organização é feita inspirada no [SAFe](http://www.scaledagileframework.com/);
+		* [Project Burndown](https://github.com/fga-verival/2017-1Grupo1/wiki#reports?report=burndown): Gráfico que estabelece o quanto do planejado foi realizado e o quanto resta realizar (no contexto do projeto como um todo);
+		* _Feedbacks_ apresentados durante a execução e gerenciado pelo líder;
+		* _Feedbacks_ apresentados durante a revisão da _sprint_.
+	* Os principais artefatos de saída são:
+		* [Project Backlog](https://github.com/fga-verival/2017-1Grupo1/issues): Conjunto de requisitos, definidos por tarefas e seus conjuntos que definem marcos (épicos), do projeto. Tal organização é feita inspirada no [SAFe](http://www.scaledagileframework.com/);
+		* Resumo da Retrospectiva: _feedbacks_ fornecidos pela equipe durante a retrospectiva da _sprint_.
 
 ## Roadmap
 
