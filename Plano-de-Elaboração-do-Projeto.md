@@ -1,3 +1,38 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Plano de Elaboração do Projeto](#plano-de-elaborao-do-projeto)
+	- [Estrutura Analítica do Projeto](#estrutura-analtica-do-projeto)
+		- [Pesquisa Preliminar](#pesquisa-preliminar)
+			- [Técnicas de Verificação de Conformidade entre Documentação e Código](#tcnicas-de-verificao-de-conformidade-entre-documentao-e-cdigo)
+			- [Técnicas de Validação de Conformidade entre Documentação e Código](#tcnicas-de-validao-de-conformidade-entre-documentao-e-cdigo)
+			- [Processos de Verificação e Validação de Conformidade entre Documentação e Código](#processos-de-verificao-e-validao-de-conformidade-entre-documentao-e-cdigo)
+		- [Análise AS-IS](#anlise-as-is)
+			- [Processos e Técnicas de Verificação nos Grupos de GPP/MDS](#processos-e-tcnicas-de-verificao-nos-grupos-de-gppmds)
+			- [Processos e Técnicas de Validação nas Disciplinas de GPP/MDS](#processos-e-tcnicas-de-validao-nas-disciplinas-de-gppmds)
+		- [Confecção TO-BE](#confeco-to-be)
+			- [Lista de Técnicas à Adotar](#lista-de-tcnicas-adotar)
+			- [Definição dos Papéis](#definio-dos-papis)
+			- [Definição do Processo](#definio-do-processo)
+		- [Definição de Ferramentas](#definio-de-ferramentas)
+			- [Catálogo de Funcionalidades Nativas do GitHub](#catlogo-de-funcionalidades-nativas-do-github)
+			- [Catálogo de Funcionalidades de Extensões do GitHub](#catlogo-de-funcionalidades-de-extenses-do-github)
+			- [Lista de Ferramentas para Atividades do Processo](#lista-de-ferramentas-para-atividades-do-processo)
+			- [Formalização do Processo com Ferramentas](#formalizao-do-processo-com-ferramentas)
+		- [Aplicação do Processo TO-BE](#aplicao-do-processo-to-be)
+			- [Edital de Grupos Voluntários](#edital-de-grupos-voluntrios)
+			- [Métricas da Aplicação do GQM do Processo](#mtricas-da-aplicao-do-gqm-do-processo)
+			- [Formalização dos Resultados](#formalizao-dos-resultados)
+	- [Processo de Desenvolvimento do Projeto](#processo-de-desenvolvimento-do-projeto)
+		- [Papéis](#papis)
+		- [Atividades](#atividades)
+	- [Roadmap](#roadmap)
+		- [Marcos do Projeto](#marcos-do-projeto)
+	- [Project Backlog](#project-backlog)
+		- [Épicos](#picos)
+		- [Tarefas](#tarefas)
+
+<!-- /TOC -->
+
 # Plano de Elaboração do Projeto
 
 ...
