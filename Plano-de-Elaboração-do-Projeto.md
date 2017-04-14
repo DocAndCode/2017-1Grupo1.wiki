@@ -208,10 +208,20 @@ O processo de desenvolvimento do projeto é feito de acordo com as diretrizes do
 
 ## Roadmap
 
+`Será descrito após o término da fase de elicitação`
+
 ### Marcos do Projeto
+
+`Será descrito após o término da fase de elicitação`
 
 ## Project Backlog
 
+`Será descrito após o término da fase de elicitação`
+
 ### Épicos
 
+`Será descrito após o término da fase de elicitação`
+
 ### Tarefas
+
+`Será descrito após o término da fase de elicitação`
