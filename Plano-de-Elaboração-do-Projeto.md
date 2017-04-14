@@ -19,11 +19,13 @@
 ...
 
 [![EAP do Projeto Doc&Code](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png)
+
 	Figura 1: Estrutura Analítica do Projeto Doc&Code
 
 ### Pesquisa Preliminar
 
 [![Entregas de Pesquisa Preliminar](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_1.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_1.png)
+
 	Figura 2: Entregas de Pesquisa Preliminar
 
 #### Técnicas de Verificação de Conformidade entre Documentação e Código
