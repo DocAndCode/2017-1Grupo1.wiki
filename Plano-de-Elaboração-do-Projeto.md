@@ -42,7 +42,7 @@ Este documento é dívido em quatro seções, são elas:
 
 ## Estrutura Analítica do Projeto
 
-A Estrutura Analítica do Projeto (EAP) é um artefato que subdivide entregas do projeto em componentes menores e melhor gerencíaveis. A construção e manutenção da EAP para o contexto do projeto **Doc&Code** segue de acordo com as diretrizes da quinta edição do PMBoK. A [Figura 1](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png) representa a EAP em seu primeiro nível, definido estes de fases. São eles:
+A Estrutura Analítica do Projeto (EAP) é um artefato que subdivide entregas do projeto em componentes menores e melhor gerencíaveis. A construção e manutenção da EAP para o contexto do projeto **Doc&Code** segue de acordo com as diretrizes da quinta edição do [PMBoK](https://www.pmi.org/pmbok-guide-standards/foundational/pmbok). A [Figura 1](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png) representa a EAP em seu primeiro nível, definido estes de fases. São eles:
 1. [Pesquisa Preliminar](#pesquisa-preliminar): Tal fase tem por objetivo criar insumos teóricos e técnicos acerca de técnicas, estudos e processos que tangenciam a verificação e validação de conformidade entre documentação e código de _software_ para a posterior confecção do processo **Doc&Code**;
 1. [Análise AS-IS](#análise-as--is): Tal fase tem por objetivo mapear os processos e técnicas de verificação de conformidade entre documentação e código de _software_ que são atualmente executados por grupos de alunos durante o desenvolvimento de projetos e do processo e técnicas de validação de conformidade entre documentação e código de _software_ que são atualmente adotados pela equipe docente nas disciplinas de Gestão de Portifólios e Projetos de _Software_ (GPP) e Métodos de Desenvolvimento de _Software_ (MDS) do curso de Engenharia de _Software_ (ESW) da Universidade de Brasília (UnB). Tal fase conclui a primeira entrega do projeto;
 1. [Confecção TO-BE](#confecção-to--be): Tal fase tem por objetivo desenvolver processo **Doc&Code**, este que é parte do produto final do projeto;
@@ -88,9 +88,15 @@ Tal entrega tem por objetivo documentar processos de verificação e validação
 
 #### Processos e Técnicas de Verificação nos Grupos de GPP/MDS
 
+Tal entrega tem por objetivo mapear os diferentes processos e técnicas de verificação adotados pelos grupos de alunos das disciplinas de GPP e MDS. O mapeamento será estabelecido por moda e os desvios de moda, onde as técnicas e atividades mais utilizadas terão maior ênfase no mapa. O responsável por geerenciar esta entrega é [Jonathan Rufino](https://github.com/JonathanRufino)
+
 #### Processos e Técnicas de Validação nas Disciplinas de GPP/MDS
 
+Tal entrega tem por objetivo mapear os diferentes processos e técnicas de validação adotados pela equipe de docentes das disciplinas de GPP e MDS. O responsável por geerenciar esta entrega é [Jonathan Rufino](https://github.com/JonathanRufino)
+
 ### Confecção TO-BE
+
+`Será descrito após o término da fase de elicitação`
 
 [![Entregas de Confecção TO-BE](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_3.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_3.png)
 
@@ -98,11 +104,19 @@ Tal entrega tem por objetivo documentar processos de verificação e validação
 
 #### Lista de Técnicas à Adotar
 
+`Será descrito após o término da fase de elicitação`
+
 #### Definição dos Papéis
+
+`Será descrito após o término da fase de elicitação`
 
 #### Definição do Processo
 
+`Será descrito após o término da fase de elicitação`
+
 ### Definição de Ferramentas
+
+`Será descrito após o término da fase de pesquisa preliminar`
 
 [![Entregas de Definição de Ferramentas](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_4.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_4.png)
 
@@ -110,13 +124,23 @@ Tal entrega tem por objetivo documentar processos de verificação e validação
 
 #### Catálogo de Funcionalidades Nativas do GitHub
 
+`Será descrito após o término da fase de pesquisa preliminar`
+
 #### Catálogo de Funcionalidades de Extensões do GitHub
+
+`Será descrito após o término da fase de pesquisa preliminar`
 
 #### Lista de Ferramentas para Atividades do Processo
 
+`Será descrito após o término da fase de pesquisa preliminar`
+
 #### Formalização do Processo com Ferramentas
 
+`Será descrito após o término da fase de pesquisa preliminar`
+
 ### Aplicação do Processo TO-BE
+
+`Será descrito após o término da fase de Análise AS-IS`
 
 [![Entregas de Aplicação do Processo TO-BE](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_5.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_5.png)
 
@@ -124,9 +148,15 @@ Tal entrega tem por objetivo documentar processos de verificação e validação
 
 #### Edital de Grupos Voluntários
 
+`Será descrito após o término da fase de Análise AS-IS`
+
 #### Métricas da Aplicação do GQM do Processo
 
+`Será descrito após o término da fase de Análise AS-IS`
+
 #### Formalização dos Resultados
+
+`Será descrito após o término da fase de Análise AS-IS`
 
 ## Processo de Desenvolvimento do Projeto
 
