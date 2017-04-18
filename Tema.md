@@ -63,4 +63,4 @@ O departamento de energia do Estado Unidos da América desenvolveu um processo d
 * JINO, Mario; MALDONADO, José Carlos; DELAMARO, Marcio Eduardo. Introdução ao Teste de Software, Ed. Campus, 2007 
 * Pressman, Roger S.Engenharia de Software, Mcgraw Hill, 2006
 * ISO 9001. Quality management systems -- Requirements. 2008. Disponível em <https://www.iso.org/standard/46486.html> acessado em 18 de abril de 2017 ás 18:55
-U.S. Department of Energy. Software Verification and Validation Procedure. 2008
+* U.S. Department of Energy. Software Verification and Validation Procedure. 2008
