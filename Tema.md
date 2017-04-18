@@ -1,3 +1,14 @@
+### Siglas
+
+| Siglas | Significado                                                                                  |
+|--------|----------------------------------------------------------------------------------------------|
+| ATPR   | Acceptance Test Plan and Results                                                             |
+| CRTT   | Change Request Tracking Tool                                                                 |
+| DOE    | U.S. Department of Energy                                                                    |
+| IEEE   | Institute of Electrical and Electronics Engineers PNNL Pacific Northwest National Laboratory |
+| SSEP   | Software Systems Engineering Process TWINS Tank Waste Information Network System             |
+| V&V    | Verificação e Validação                                                                      |
+
 ### Problemática
 Atividades de verificação e validação são essenciais no decorrer do processo de desenvolvimento de software. Entretanto, é bastante generalizada a ideia de que só se deve avaliar a qualidade do software ao final do processo através de atividades de testes (JINO; MALDONADO; DELAMARO, 2007). Sendo assim, a existência de defeitos e inconsistências entre a documentação e código do produto, no decorrer do desenvolvimento, é inevitável. Uma vez que só se validará no final do processo.
 
@@ -46,8 +57,10 @@ O departamento de energia do Estado Unidos da América desenvolveu um processo d
 | Quality Engineer     | 15 | Review and approve the ATPR, resolving comments with the Tester as needed.                                                                                                                                                                                                                                                                                    |
 | Project Manager      | 16 | Maintain a file copy of the completed and approved ATPR.                                                                                                                                                                                                                                                                                                      |
 
+
 ### Referências
 
 * JINO, Mario; MALDONADO, José Carlos; DELAMARO, Marcio Eduardo. Introdução ao Teste de Software, Ed. Campus, 2007 
 * Pressman, Roger S.Engenharia de Software, Mcgraw Hill, 2006
 * ISO 9001. Quality management systems -- Requirements. 2008. Disponível em <https://www.iso.org/standard/46486.html> acessado em 18 de abril de 2017 ás 18:55
+U.S. Department of Energy. Software Verification and Validation Procedure. 2008
