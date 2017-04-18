@@ -42,25 +42,25 @@ Este documento é dívido em quatro seções, são elas:
 
 ## Estrutura Analítica do Projeto
 
-A Estrutura Analítica do Projeto (EAP) é um artefato que subdivide entregas do projeto em componentes menores e melhor gerencíaveis. A construção e manutenção da EAP para o contexto do projeto **Doc&Code** segue de acordo com as diretrizes da quinta edição do [PMBoK](https://www.pmi.org/pmbok-guide-standards/foundational/pmbok). A [Figura 1](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png) representa a EAP em seu primeiro nível, definido estes de fases. São eles:
+A Estrutura Analítica do Projeto (EAP) é um artefato que subdivide entregas do projeto em componentes menores e melhor gerencíaveis. A construção e manutenção da EAP para o contexto do projeto **Doc&Code** segue de acordo com as diretrizes da quinta edição do [PMBoK](https://www.pmi.org/pmbok-guide-standards/foundational/pmbok). A [Figura 1](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap.png) representa a EAP em seu primeiro nível, definido estes de fases. São eles:
 1. [Pesquisa Preliminar](#pesquisa-preliminar): Tal fase tem por objetivo criar insumos teóricos e técnicos acerca de técnicas, estudos e processos que tangenciam a verificação e validação de conformidade entre documentação e código de _software_ para a posterior confecção do processo **Doc&Code**;
 1. [Análise AS-IS](#análise-as-is): Tal fase tem por objetivo mapear os processos e técnicas de verificação de conformidade entre documentação e código de _software_ que são atualmente executados por grupos de alunos durante o desenvolvimento de projetos e do processo e técnicas de validação de conformidade entre documentação e código de _software_ que são atualmente adotados pela equipe docente nas disciplinas de Gestão de Portifólios e Projetos de _Software_ (GPP) e Métodos de Desenvolvimento de _Software_ (MDS) do curso de Engenharia de _Software_ (ESW) da Universidade de Brasília (UnB). Tal fase conclui a primeira entrega do projeto;
 1. [Confecção TO-BE](#confecção-to-be): Tal fase tem por objetivo desenvolver processo **Doc&Code**, este que é parte do produto final do projeto;
 1. [Definição de Ferramentas](#definição-de-ferramentas): Tal fase tem por objetivo definir quais ferramentas irão ser integrados no processo **Doc&Code** parra a primeira aplicação do mesmo. Tal fase conclui a segunda entrega do projeto;
 1. [Aplicação do Processo TO-BE](#aplicação-do-processo-to-be): Tal fase tem por objetivo executar o processo **Doc&Code** e sumarizar os resultados do mesmo. Tal sumarização concluí o produto do projeto. Tal fase conclui o projeto.
 
-[![EAP do Projeto Doc&Code](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap.png)
+[![EAP do Projeto Doc&Code](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap.png)
 
 	Figura 1: Estrutura Analítica do Projeto Doc&Code
 
 ### Pesquisa Preliminar
 
-Fase contemplada para a primeira entrega do projeto. Tem por objetivo criar insumos teóricos e técnicos acerca de técnicas, estudos e processos que tangenciam a verificação e validação de conformidade entre documentação e código de _software_. A [Figura 2](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_1.png) descreve as principais entregas desta fase. São elas:
+Fase contemplada para a primeira entrega do projeto. Tem por objetivo criar insumos teóricos e técnicos acerca de técnicas, estudos e processos que tangenciam a verificação e validação de conformidade entre documentação e código de _software_. A [Figura 2](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_1.png) descreve as principais entregas desta fase. São elas:
 1. [Técnicas de Verificação de Conformidade entre Documentação e Código](#técnicas-de-verificação-de-conformidade-entre-documentação-e-código): Catálogo de artigos que contemplam o enunciado e faz parte do contexto do projeto;
 1. [Técnicas de Validação de Conformidade entre Documentação e Código](#técnicas-de-validação-de-conformidade-entre-documentação-e-código): Catálogo de artigos que contemplam o enunciado e faz parte do contexto do projeto;
 1. [Processos de Verificação e Validação de Conformidade entre Documentação e Código](#processos-de-verificação-e-validação-de-conformidade-entre-documentação-e-código): Catálogo de artigos e documentos de projetos e processos que contemplam o enunciado e fazem parte do contexto do projeto;
 
-[![Entregas de Pesquisa Preliminar](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_1.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_1.png)
+[![Entregas de Pesquisa Preliminar](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_1.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_1.png)
 
 	Figura 2: Entregas de Pesquisa Preliminar
 
@@ -78,11 +78,11 @@ Tal entrega tem por objetivo documentar processos de verificação e validação
 
 ### Análise AS-IS
 
-Última fase contemplada para a primeira entrega do projeto. Tem por objetivo mapear em forma de diagrama de processo e relatos técnicos os processos e técnicas de verificação de conformidade entre documentação e código de _software_ que são atualmente executados por grupos de alunos e pela equipe de docentes nas disciplinas de GPP e MDS do curso de ESW da UnB. Tal mapeamento estará disponível na Wiki do projeto, na página [Mapeamento AS-IS](Mapeamento-AS--IS). O processo e técnicas que serão utilizados para o mapeamento seguirá as diretrizes definidas pelo [BPM CBoK](http://www.abpmp.org/resource/resmgr/Docs/ABPMP_CBOK_Guide__Portuguese.pdf) para análise de processos. A [Figura 3](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_2.png) descreve as principais entregas desta fase. São elas:
+Última fase contemplada para a primeira entrega do projeto. Tem por objetivo mapear em forma de diagrama de processo e relatos técnicos os processos e técnicas de verificação de conformidade entre documentação e código de _software_ que são atualmente executados por grupos de alunos e pela equipe de docentes nas disciplinas de GPP e MDS do curso de ESW da UnB. Tal mapeamento estará disponível na Wiki do projeto, na página [Mapeamento AS-IS](Mapeamento-AS--IS). O processo e técnicas que serão utilizados para o mapeamento seguirá as diretrizes definidas pelo [BPM CBoK](http://www.abpmp.org/resource/resmgr/Docs/ABPMP_CBOK_Guide__Portuguese.pdf) para análise de processos. A [Figura 3](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_2.png) descreve as principais entregas desta fase. São elas:
 1. [Processos e Técnicas de Verificação de Conformidade entre Documentação e Código](#processos-e-técnicas-de-verificação-de-conformidade-entre-documentação-e-código): Mapeamento dos diferentes processos e técnicas de verificação adotados pelos grupos de alunos;
 1. [Processos e Técnicas de Validação de Conformidade entre Documentação e Código](#processos-e-técnicas-de-verificação-de-conformidade-entre-documentação-e-código): Mapeamento do processo e técnicas de validação adotados pela equipe de docentes;
 
-[![Entregas de Análise AS-IS](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_2.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_2.png)
+[![Entregas de Análise AS-IS](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_2.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_2.png)
 
 	Figura 3: Entregas de Análise AS-IS
 
@@ -98,7 +98,7 @@ Tal entrega tem por objetivo mapear os diferentes processos e técnicas de valid
 
 `Será descrito após o término da fase de elicitação`
 
-[![Entregas de Confecção TO-BE](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_3.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_3.png)
+[![Entregas de Confecção TO-BE](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_3.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_3.png)
 
 	Figura 3: Entregas de Confecção TO-BE
 
@@ -118,7 +118,7 @@ Tal entrega tem por objetivo mapear os diferentes processos e técnicas de valid
 
 `Será descrito após o término da fase de pesquisa preliminar`
 
-[![Entregas de Definição de Ferramentas](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_4.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_4.png)
+[![Entregas de Definição de Ferramentas](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_4.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_4.png)
 
 	Figura 4: Entregas de Definição de Ferramentas
 
@@ -142,7 +142,7 @@ Tal entrega tem por objetivo mapear os diferentes processos e técnicas de valid
 
 `Será descrito após o término da fase de Análise AS-IS`
 
-[![Entregas de Aplicação do Processo TO-BE](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_5.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/doccode_eap_5.png)
+[![Entregas de Aplicação do Processo TO-BE](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_5.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_5.png)
 
 	Figura 5: Entregas de Aplicação do Processo TO-BE
 
@@ -162,7 +162,7 @@ Tal entrega tem por objetivo mapear os diferentes processos e técnicas de valid
 
 O processo de desenvolvimento do projeto é feito de acordo com as diretrizes do [Scrum](https://www.scrum.org/resources/what-is-scrum), com pequenas adaptações para melhor execução no contexto deste projeto. As atividades foram concebidas de forma a garantir, também, conformidade com o modelo [Plan-Do-Check-Act](http://asq.org/learn-about-quality/project-planning-tools/overview/pdca-cycle.html) (PDCA) de melhoria de contínua de processo/desenvolvimento.
 
-[![Processo de Desenvolvimento do Projeto](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/VeV_Processo.png)](https://raw.githubusercontent.com/fga-verival/2017-1Grupo1/master/doccode/resources/VeV_Processo.png)
+[![Processo de Desenvolvimento do Projeto](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/VeV_Processo.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/VeV_Processo.png)
 
 	Figura 6: Processo de Desenvolvimento do Projeto
 
