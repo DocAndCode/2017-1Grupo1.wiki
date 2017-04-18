@@ -29,7 +29,7 @@ A seguir é apresentado o Diagrama de Causa e Efeito do contexto abordado por es
 
 O problema que será abordado no presente trabalho é: **Incoerência entre Documentação e Código**.
 
-É possível identificar nos trabalhos já realizados na disciplina que nem sempre tudo aquilo que os grupos documentaram está implementado no código, ou até mesmo que algo que foi implementado não esteja presente na documentação. Considerando que esses fatores em projetos reais, e até mesmo acadêmicos, podem gerar uma série de outros fatores como estouro de orçamento, atraso no planejamento, horas extra de trabalho etc, este trabalho busca uma solução para o problema descrito acima.
+É possível identificar nos trabalhos já realizados na disciplina que nem sempre tudo aquilo que os grupos documentaram está implementado no código, ou até mesmo que algo que foi implementado não esteja presente na documentação. Considerando que esses fatores em projetos reais, e até mesmo acadêmicos, podem gerar uma série de outros fatores como estouro de orçamento, atraso no planejamento, horas extra de trabalho, entre outros. Este trabalho busca uma solução para o problema descrito acima.
 
 ### 2.2 Causas
 
