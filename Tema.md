@@ -1,5 +1,3 @@
-## Tema
-
 ### Problemática
 Atividades de verificação e validação são essenciais no decorrer do processo de desenvolvimento de software. Entretanto, é bastante generalizada a ideia de que só se deve avaliar a qualidade do software ao final do processo através de atividades de testes. Sendo assim, a existência de defeitos e inconsistências entre a documentação e código do produto, no decorrer do desenvolvimento, é inevitável. Uma vez que só se validará no final do processo.
 
@@ -13,7 +11,7 @@ Um processo, é um conjunto de atividades que juntas resultam em um produto fina
 
 Um processo de V&V de software, de uma forma genérica, deve primeiramente planejar a validação do produto, ou seja, deve traçar um plano de como cada atividade será realizada, por quem e quando. Também é fundamental o registro dos resultados de cada atividade, realizar o monitoramento e avaliar. Chegando assim à uma conclusão acerca do projeto sendo validado. A figura a seguir apresenta uma forma genérica a sequencia de atividades bases apresentadas anteriormente para a realização de um processo de V&V.
 
-
+![](images/processo.png)
 
 Conforme falado no primeiro parágrafo dessa sessão, é necessário a definição de técnicas à serem utilizadas na execução das atividades do processo. No contexto de V&V pode-se ter duas categorias de técnicas: estáticas(inspeção, walkthrough, revisões, auditorias) e dinâmicas (testes). As técnicas estáticas tem como objetivo analisar a documentação enquanto as técnicas dinâmicas analisam a execução de código.
 
