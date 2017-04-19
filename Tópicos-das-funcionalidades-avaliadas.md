@@ -11,28 +11,28 @@ Falar em quais situações é proveitoso ou não utilizar certa funcionalidade d
 Falar de repositórios que fazem uso na vida real, citar exemplos de como funciona o processo com essa ferramenta.
 
 ## Extensões
-# Github improved
+### Github improved
 
-# Github Sequence Diagrams
+### Github Sequence Diagrams
 
-# GitHub Real Names
+### GitHub Real Names
 
-# Scrutinizer for GitHub
+### Scrutinizer for GitHub
 
-# GitHub Time Tracking
+### GitHub Time Tracking
 
-# Table of Contents for GitHub
+### Table of Contents for GitHub
 
-# GitHub code review
+### GitHub code review
 
-# UMLet GitHub
+### UMLet GitHub
 
-# github-issue-utils
+### github-issue-utils
 
-# GitHub Projects Plus
+### GitHub Projects Plus
 
-# Wiki Search for GitHub (MAYBE)
+### Wiki Search for GitHub (MAYBE)
 
-# Pivotal Linked Github (MAYBE)
+### Pivotal Linked Github (MAYBE)
 
 
