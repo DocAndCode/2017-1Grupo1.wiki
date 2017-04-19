@@ -1,3 +1,6 @@
+O Github permite que você crie ou configure integrações que interagem com determinados eventos da aplicação. Isso pode ser usado para atualizar uma analise estatica, ativar compilações de CI, atualizar uma imagem de backup ou até mesmo implantar em seu servidor de produção. Com esse leque de possibilidades existem extensões adicionadas ao navegador web e integradas à plataforma que podem vir a ser uteis no decorrer desse projeto. Abaixo estão listadas algumas da que mais se aproximam da proposta.
+
+
 ## [Codecov: Code Coverage Overlay](https://codecov.io)
 <a href="https://chrome.google.com/webstore/detail/codecov-extension/keefkhehidemnokodkdkejapdgfjmijf"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a>
 <a href="https://addons.mozilla.org/en-US/firefox/addon/codecov-extension/"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" width="24" /></a>
