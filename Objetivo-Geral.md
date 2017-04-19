@@ -1,8 +1,8 @@
 ## Sumário
 
-[1. Introdução](#introdução) <br>
-[2. Objetivo Geral](#objetivo-geral) <br>
-[3. Justificativa](justificativa) <br>
+[1. Introdução](#1-introdução) <br>
+[2. Objetivo Geral](#2-objetivo-geral) <br>
+[3. Justificativa](#3-justificativa) <br>
 
 ## 1. Introdução
 
