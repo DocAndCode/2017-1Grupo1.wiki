@@ -62,5 +62,5 @@ Exibe issues e pull requests na guia de issues.
 ZenHub é o primeiro conjunto de gerenciamento de projetos que funciona nativamente no GitHub; Aprimorando seu fluxo de trabalho com recursos construídos especificamente para startups, equipes de engenharia de rápida movimentação ea comunidade de código aberto. O produto é uma extensão de navegador que injeta funcionalidades avançadas, incluindo kanban, feedback de colegas por meio de um botão +1 e suporte para carregar qualquer tipo de arquivo diretamente na interface do GitHub. O ZenHub facilita a centralização de todos os processos no GitHub, mantendo sua equipe ágil e ágil.
 
 <details><summary>Screenshots</summary>
- ![ZenHub](https://dl.dropboxusercontent.com/s/yosmyg8zsl5tyc5/zenhub.jpg)
+  <img src='https://dl.dropboxusercontent.com/s/yosmyg8zsl5tyc5/zenhub.jpg'/>
 </details>
