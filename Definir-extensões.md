@@ -75,7 +75,7 @@ Exibe issues e pull requests na guia de issues.
 </details>
 
 ## [UMLet GitHub](https://github.com/CalumJEadie/umlet-github)
-<a href="https://chrome.google.com/webstore/detail/github-sequence-diagrams/okomebddpkofkggafolekknmhookbkcf"><img src="https://chrome.google.com/webstore/detail/umlet-github/paimimbkklhmfcbbgmhpfpjaikijhppl?hl=en-GB" width="24" /></a>
+<a href="https://chrome.google.com/webstore/detail/github-sequence-diagrams/okomebddpkofkggafolekknmhookbkcf"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a>
 
 Exibe diagramaas do uml nas pagina do github, diagramas devem ser criados na ferramenta UMLet.
 <details><summary>Screenshots</summary>
