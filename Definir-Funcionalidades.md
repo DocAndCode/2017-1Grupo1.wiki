@@ -45,9 +45,9 @@ O PR é uma forma transparente de manter a colaboração de código do projeto. 
 
 Muitos projetos utilizam essa funcionalidade, alguns deles:
 
-[Prezento](https://github.com/mezuro/prezento/pulls)
-[Angular](https://github.com/angular/angular/pulls)
-[Ubuntu](https://github.com/ubuntu/ubuntu-make/pulls)
+- [Prezento](https://github.com/mezuro/prezento/pulls)
+- [Angular](https://github.com/angular/angular/pulls)
+- [Ubuntu](https://github.com/ubuntu/ubuntu-make/pulls)
 
 ## README
 
