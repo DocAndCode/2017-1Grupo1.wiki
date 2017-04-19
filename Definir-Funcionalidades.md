@@ -18,7 +18,18 @@ Projetos de código aberto usam muito essa funcionalidade do github alguns exemp
 
 ## Wiki
 
-A wiki do _GitHub_ é onde as informações de longo termo relacionadas ao projeto são mantidas. As wikis são páginas colaborativas para documentar o projeto, como é o seu processo de desenvolvimento, os princípios que envolvem esse projeto e como usar.
+### Contexto
+A wiki do _GitHub_ é onde as informações de longo termo relacionadas ao projeto são mantidas. As wikis são páginas colaborativas para documentar o projeto, como é o seu processo de desenvolvimento, os princípios que envolvem esse projeto e como usar, mais informações da wiki podem ser encontradas em [1].
+
+### Vantagens e Desvantagens
+As Wikis podem ser escritas em diversas linguagens de marcação como o Markdown[2] e o Rdoc[3], ainda é possível criar um menu lateral que exibe páginas de forma organizada. Entretanto, além dos links que podem ser usados, no wiki não existe uma funcionalidade especifica para acompanhar ou relacionar as pages com outras funcionalidades como _issues_ ou _PRs_. É um recurso bem independente dentre as funções nativas.
+
+### Exemplos reais
+
+Alguns projetos populares que usam o recurso da Wiki no github podem ser encontrados no seguinte link: 
+
+https://github.com/showcases/projects-with-great-wikis
+
 
 ## README
 
@@ -29,3 +40,9 @@ A intenção de uma _README_ é para rapidamente orientar os leitores sobre o qu
 * Como os usuários podem contribuir com o projeto
 * Onde os usuários podem buscar ajuda para com o seu projeto
 * Quem mantém e contribui com o projeto
+
+## Referências
+
+[1] https://help.github.com/articles/about-github-wikis/
+[2] https://daringfireball.net/projects/markdown/
+[3] https://rdoc.github.io/rdoc/index.html
