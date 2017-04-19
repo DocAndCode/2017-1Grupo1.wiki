@@ -1,6 +1,20 @@
 ## Issues
 
-No _GitHub_ existe uma seção muito importante  e útil para qualquer projeto de desenvolvimento de software. As _Issues_ são basicamente questões do projeto que podem assumir os estados de aberta ou fechada. A cada issue, podem ser associadas labels que servem de indicadores explicativos. Além disso, issues podem ser atribuídas a um responsável que contribui para um determinado projeto e ainda podem estar relacionadas à _milestones_ do projeto.
+### Contexto
+No _GitHub_ existe uma seção muito importante  e útil para qualquer projeto de desenvolvimento de software. As _Issues_ são basicamente questões do projeto que podem assumir os estados de aberta ou fechada. A cada issue, podem ser associadas labels que servem de indicadores explicativos. Além disso, issues podem ser atribuídas a um responsável que contribui para um determinado projeto e ainda podem estar relacionadas à _milestones_(marcos) do projeto.
+
+### Vantagem e desvantagens
+As issues são muito úteis com questões relacionadas a código, como podemos ver em diversos repositórios de código aberto. Elas proveem de forma fácil e organizada a cooperação entre colaboradores e usuários para soluções de problemas. Dentro de uma issue é possível referenciar outras issues, pessoas, ramos do projeto, bem como requisições de contribuições, conhecidas por _Pull Request (PR)_.
+
+Apesar das diversas funcionalidades das issues, não existe ainda uma integração delas com a wiki, o que complica a situação do processo.
+
+### Exemplos reais
+
+Projetos de código aberto usam muito essa funcionalidade do github alguns exemplos:
+
+- [Hystrix](https://github.com/Netflix/Hystrix)
+- [Kuniri](https://github.com/Kuniri/kuniri)
+- [Vraptor4](https://github.com/caelum/vraptor4)
 
 ## Wiki
 
