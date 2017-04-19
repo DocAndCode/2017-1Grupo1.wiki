@@ -6,7 +6,7 @@
 Cobertura de código para Github e Bitbucket. Suporta commits, blobs, blame, compare, pulls e muito mais. Livre para repositórios de código aberto.
 
 <details><summary>Screenshots</summary>
-![Codecov](https://cloud.githubusercontent.com/assets/2041757/10658044/5a971f60-7893-11e5-8e89-a51cac2b21cf.png)
+<img src='https://cloud.githubusercontent.com/assets/2041757/10658044/5a971f60-7893-11e5-8e89-a51cac2b21cf.png'/>
 </details>
 
 ## [GitHub Highlight Selected](https://github.com/Nuclides/github-highlight-selected)
@@ -16,7 +16,7 @@ Cobertura de código para Github e Bitbucket. Suporta commits, blobs, blame, com
 Realce a palavra selecionada na exibição da fonte do GitHub como no Sublime.
 
 <details><summary>Screenshots</summary>
- ![GitHub Highlight Selected](https://dl.dropboxusercontent.com/s/2un7ezpdipunn70/github-highlight-selected.jpg)
+ <img src='https://dl.dropboxusercontent.com/s/2un7ezpdipunn70/github-highlight-selected.jpg'>
 </details>
 
 
@@ -26,7 +26,7 @@ Realce a palavra selecionada na exibição da fonte do GitHub como no Sublime.
 Adicionar opção para filtrar arquivos em pull requests.
 
 <details><summary>Screenshots</summary>
- ![GitHub Pr Filter](https://raw.githubusercontent.com/danielhusar/github-pr-filter/master/demo.png)
+ <img src='https://raw.githubusercontent.com/danielhusar/github-pr-filter/master/demo.png'>
 </details>
 
 ## [Github Travis Stat](https://github.com/Yaowenjie/travis-github-chrome-extension)
@@ -52,7 +52,7 @@ Reveja os repositórios no GitHub como em um Pull Request. Esta extensão adicio
 Exibe issues e pull requests na guia de issues.
 
 <details><summary>Screenshots</summary>
- ![Show All GitHub Issues](https://raw.githubusercontent.com/sindresorhus/show-all-github-issues/master/screenshot.png)
+ <img src='https://raw.githubusercontent.com/sindresorhus/show-all-github-issues/master/screenshot.png'>
 </details>
 
 ## [ZenHub](https://www.zenhub.com/)
