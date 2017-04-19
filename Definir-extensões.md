@@ -56,7 +56,7 @@ Exibe issues e pull requests na guia de issues.
 </details>
 
 ## ZenHub
-<a href="https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a>
+<a href="https://www.zenhub.com/"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a>
 <a href="https://www.zenhub.com/"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" width="24" /></a>
 
 ZenHub é o primeiro conjunto de gerenciamento de projetos que funciona nativamente no GitHub; Aprimorando seu fluxo de trabalho com recursos construídos especificamente para startups, equipes de engenharia de rápida movimentação ea comunidade de código aberto. O produto é uma extensão de navegador que injeta funcionalidades avançadas, incluindo kanban, feedback de colegas por meio de um botão +1 e suporte para carregar qualquer tipo de arquivo diretamente na interface do GitHub. O ZenHub facilita a centralização de todos os processos no GitHub, mantendo sua equipe ágil e ágil.
