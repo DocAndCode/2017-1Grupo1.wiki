@@ -31,8 +31,27 @@ Alguns projetos populares que usam o recurso da Wiki no github podem ser encontr
 https://github.com/showcases/projects-with-great-wikis
 
 
+## Pull Request
+
+### Contexto
+
+_Pull request(PR)_ é uma forma de colocar as modificações dentro do código do projeto em evidência para que os demais colaboradores possam ver, avaliar e opinar mais mudanças. Em projetos grandes, costuma-se ter a política de que toda alteração de código devem passar por um PR.
+
+### Vantagens e Desvantagens
+
+O PR é uma forma transparente de manter a colaboração de código do projeto. A funcionalidade conta com referência de issues, marcação de texto, atribuição de responsáveis, visualização de código, comentário de código por linha, comentário geral, entre outras. Bem como a wiki, não existe além dos hiperlinks, uma forma de referenciar a wiki, o que desvincula a motivação desse mapeamento.
+
+### Exemplos Reais
+
+Muitos projetos utilizam essa funcionalidade, alguns deles:
+
+[Prezento](https://github.com/mezuro/prezento/pulls)
+[Angular](https://github.com/angular/angular/pulls)
+[Ubuntu](https://github.com/ubuntu/ubuntu-make/pulls)
+
 ## README
 
+### Contexto
 A intenção de uma _README_ é para rapidamente orientar os leitores sobre o que o seu projeto pode realizar. Ajuda a comunicar as expectativas do projeto e manter contribuidores. Normalmente um _README_ possui as seguintes informações:
 
 * O que o projeto realiza
