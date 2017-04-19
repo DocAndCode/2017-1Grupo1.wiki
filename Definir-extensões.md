@@ -29,6 +29,25 @@ Adicionar opção para filtrar arquivos em pull requests.
  <img src='https://raw.githubusercontent.com/danielhusar/github-pr-filter/master/demo.png'>
 </details>
 
+## [GitHub Projects Plus](https://github.com/ofzza/github-projects-extension)
+<a href="https://chrome.google.com/webstore/detail/github-enterprise-project/gadfbgfecpifebbanedpkjfkoajpkojo"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a>
+
+Oferece ferramentas para github projects
+
+<details><summary>Screenshots</summary>
+  <img src='https://lh3.googleusercontent.com/RSLO_y4WLpxuX_FFUYPsCZFzjcuiAhJpGLg-q5AVOj4kMPhhRRh6FSfPl_WpkvCuBuQB-sPq8S8=s640-h400-e365-rw'/>
+</details>
+
+## [Github Sequence Diagrams](https://bramp.github.io/js-sequence-diagrams/)
+<a href="https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a>
+
+Permite a criação de diagramas de sequencia  nas paginas do github
+
+<details><summary>Screenshots</summary>
+  <img src='https://lh5.googleusercontent.com/a4YlfZekMssrucJC6nBLk6EuL_ltUdC_Evcy1yXJetQ8Bu2aeo8RJ2ZwohGhVyAzmuENZrBJ=s640-h400-e365-rw'/>
+</details>
+
+
 ## [Github Travis Stat](https://github.com/Yaowenjie/travis-github-chrome-extension)
 <a href="https://chrome.google.com/webstore/detail/github-travis-stat/ekkfhiophiaakmeppcnkblpbbjlnlnmh"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a>
 
@@ -53,6 +72,23 @@ Exibe issues e pull requests na guia de issues.
 
 <details><summary>Screenshots</summary>
  <img src='https://raw.githubusercontent.com/sindresorhus/show-all-github-issues/master/screenshot.png'>
+</details>
+
+## [UMLet GitHub](https://github.com/CalumJEadie/umlet-github)
+<a href="https://chrome.google.com/webstore/detail/github-sequence-diagrams/okomebddpkofkggafolekknmhookbkcf"><img src="https://chrome.google.com/webstore/detail/umlet-github/paimimbkklhmfcbbgmhpfpjaikijhppl?hl=en-GB" width="24" /></a>
+
+Exibe diagramaas do uml nas pagina do github, diagramas devem ser criados na ferramenta UMLet.
+<details><summary>Screenshots</summary>
+  <img src='https://raw.githubusercontent.com/CalumJEadie/umlet-github/master/screenshots/view-xml-svg-combined.png'/>
+</details>
+
+## [Wiki Search for GitHub](https://github.com/linyows/github-wiki-search)
+<a href="https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a>
+
+Exibe barra de pesquisa dentre paginas da wki
+
+<details><summary>Screenshots</summary>
+  <img src='https://raw.githubusercontent.com/linyows/github-wiki-search/master/images/3.png'/>
 </details>
 
 ## [ZenHub](https://www.zenhub.com/)
