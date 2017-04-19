@@ -63,5 +63,7 @@ A intenção de uma _README_ é para rapidamente orientar os leitores sobre o qu
 ## Referências
 
 [1] https://help.github.com/articles/about-github-wikis/
+
 [2] https://daringfireball.net/projects/markdown/
+
 [3] https://rdoc.github.io/rdoc/index.html
