@@ -1,7 +1,7 @@
 ## Sumário
 
-[Introdução](#introdução)
-[Objetivo Geral](#objetivo-geral)
+[1. Introdução](#introdução) <br>
+[2. Objetivo Geral](#objetivo-geral)
 
 ## 1. Introdução
 
@@ -11,4 +11,5 @@ O objetivo geral aqui tratado, refere-se a uma visão mais ampla de resolução 
 
 Tendo em vista a incoerência entre documentação e código percebida no decorrer dos semestres nos projetos desenvolvidos nas disciplinas de GPP e MDS, o presente trabalho tem como objetivo geral aplicar um processo bem definido de verificação e validação entre os artefatos documentais e de código produzidos, de forma a garantir para estes uma maior conformidade de um para com outro. 
 Sanando as causas do [problema](https://github.com/fga-verival/2017-1Grupo1/wiki/Problema) identificado, busca-se garantir rastreabilidade segura em todo o corpo do projeto, bem como maior previsibilidade de problemas e estratégias de correção, além padronização e coerência no que se refere ao projeto em si. Aplicando-se o processo na dinâmica da disciplina, tem-se por objetivo ainda que o mesmo processo de verificação e validação possa garantir aos alunos uma melhor absorção e aprendizagem do conteúdo lecionado, bem como a dinamicidade dos processos que compreendem as disciplinas, tornando a experiência de execução a mais próxima e adequada possível ao mercado real. 
+
 
