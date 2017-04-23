@@ -1,5 +1,7 @@
 # Contexto
-Colocar aqui o resto do material em tópico das funcionalidades e definir extensões, contextualizando com o uso do github.
+Em [problemas](https://github.com/fga-verival/2017-1Grupo1/wiki/Problema) é retratado o desafio das disciplinas de MDS e GPP para manter código consistente com os outros artefatos de software. Tais documentos são mantidos na plataforma digital chamada [Github](https://github.com/about).
+
+Dentre as muitas funcionalidades do github, algumas são de maior impacto no processo de desenvolvimento do contexto tratado neste trabalho, essas são citadas em [definição de funcionalidades](https://github.com/fga-verival/2017-1Grupo1/wiki/Definir-Funcionalidades). Tendo ciência das ferramentas utilizadas, do processo e problemas, em seguida será feito uma analise de soluções para o contexto apresentado.
 
 # Proposta de solução
 
