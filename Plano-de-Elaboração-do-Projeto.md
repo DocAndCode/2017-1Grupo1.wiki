@@ -1,10 +1,10 @@
 ## Sumário
-<sub>
-* [1. Estrutura Analítica do Projeto](#1-estrutura-anal%C3%ADtica-do-projeto)
+
+<sub>* [1. Estrutura Analítica do Projeto](#1-estrutura-anal%C3%ADtica-do-projeto)</sub>
 * [2. Processo de Desenvolvimento do Projeto](#2-processo-de-desenvolvimento-do-projeto)
 * [3. Roadmap](#3-roadmap)
 * [4. Project Backlog](#4-project-backlog)
-</sub>
+
 
 ----
 
