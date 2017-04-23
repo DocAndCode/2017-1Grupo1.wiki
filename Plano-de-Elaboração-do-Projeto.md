@@ -13,7 +13,7 @@ O presente documento descreve o planejamento do projeto **Doc&Code** de forma ge
 
 O estado atual do planejamento é [Confecção TO-BE](#13-confec%C3%A7%C3%A3o-to-be), datado em `22/04/2017`. O responsável pela manutenção deste documento é [Jonathan Moraes](https://github.com/arkye).
 
-Este documento é dívido em quatro seções, são elas:
+Este documento é divido em quatro seções, são elas:
 1. [Estrutura Analítica do Projeto](#1-estrutura-anal%C3%ADtica-do-projeto): Define as fases e suas respectivas entregas do projeto;
 1. [Processo de Desenvolvimento do Projeto](#2-processo-de-desenvolvimento-do-projeto): Define as principais atividades iterativas para o desenvolvimento do projeto;
 1. [Roadmap](#3-roadmap): Define a linha do tempo planejado de entregas para a fase atual do projeto e as posteriores;
@@ -21,12 +21,12 @@ Este documento é dívido em quatro seções, são elas:
 
 ## 1. Estrutura Analítica do Projeto
 
-A Estrutura Analítica do Projeto (EAP) é um artefato que subdivide entregas do projeto em componentes menores e melhor gerencíaveis. A construção e manutenção da EAP para o contexto do projeto **Doc&Code** segue de acordo com as diretrizes da quinta edição do [PMBoK](https://www.pmi.org/pmbok-guide-standards/foundational/pmbok). A [Figura 1](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap.png) representa a EAP em seu primeiro nível, definido estes de fases. São eles:
-1. [Pesquisa Preliminar](#pesquisa-preliminar): Tal fase tem por objetivo criar insumos teóricos e técnicos acerca de técnicas, estudos e processos que tangenciam a verificação e validação de conformidade entre documentação e código de _software_ para a posterior confecção do processo **Doc&Code**;
-1. [Análise AS-IS](#análise-as-is): Tal fase tem por objetivo mapear os processos e técnicas de verificação de conformidade entre documentação e código de _software_ que são atualmente executados por grupos de alunos durante o desenvolvimento de projetos e do processo e técnicas de validação de conformidade entre documentação e código de _software_ que são atualmente adotados pela equipe docente nas disciplinas de Gestão de Portifólios e Projetos de _Software_ (GPP) e Métodos de Desenvolvimento de _Software_ (MDS) do curso de Engenharia de _Software_ (ESW) da Universidade de Brasília (UnB). Tal fase conclui a primeira entrega do projeto;
-1. [Confecção TO-BE](#confecção-to-be): Tal fase tem por objetivo desenvolver processo **Doc&Code**, este que é parte do produto final do projeto;
-1. [Definição de Ferramentas](#definição-de-ferramentas): Tal fase tem por objetivo definir quais ferramentas irão ser integrados no processo **Doc&Code** parra a primeira aplicação do mesmo. Tal fase conclui a segunda entrega do projeto;
-1. [Aplicação do Processo TO-BE](#aplicação-do-processo-to-be): Tal fase tem por objetivo executar o processo **Doc&Code** e sumarizar os resultados do mesmo. Tal sumarização concluí o produto do projeto. Tal fase conclui o projeto.
+A Estrutura Analítica do Projeto (EAP) é um artefato que subdivide entregas do projeto em componentes menores e melhor gerencíaveis. A construção e manutenção da EAP para o contexto do projeto **Doc&Code** segue de acordo com as diretrizes da quinta edição do [PMBoK](https://www.pmi.org/pmbok-guide-standards/foundational/pmbok). A [Figura 1](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap.png) representa a EAP em seu primeiro nível, definido estes de fases. São elas:
+1. [Pesquisa Preliminar](#11-pesquisa-preliminar): Tal fase tem por objetivo criar insumos teóricos e técnicos acerca de técnicas, estudos e processos que tangenciam a verificação e validação de conformidade entre documentação e código de _software_ para a posterior confecção do processo **Doc&Code**;
+1. [Análise AS-IS](#12-an%C3%A1lise-as-is): Tal fase tem por objetivo mapear os processos e técnicas de verificação de conformidade entre documentação e código de _software_ que são atualmente executados por grupos de alunos durante o desenvolvimento de projetos e do processo e técnicas de validação de conformidade entre documentação e código de _software_ que são atualmente adotados pela equipe docente nas disciplinas de Gestão de Portifólios e Projetos de _Software_ (GPP) e Métodos de Desenvolvimento de _Software_ (MDS) do curso de Engenharia de _Software_ (ESW) da Universidade de Brasília (UnB). Tal fase conclui a primeira entrega do projeto;
+1. [Confecção TO-BE](#13-confec%C3%A7%C3%A3o-to-be): Tal fase tem por objetivo desenvolver o processo **Doc&Code**, este que é parte do produto final do projeto;
+1. [Definição de Ferramentas](#14-defini%C3%A7%C3%A3o-de-ferramentas): Tal fase tem por objetivo definir quais ferramentas irão ser integrados no processo **Doc&Code** para a primeira aplicação do mesmo. Tal fase conclui a segunda entrega do projeto;
+1. [Aplicação do Processo TO-BE](#15-aplica%C3%A7%C3%A3o-do-processo-to-be): Tal fase tem por objetivo executar o processo **Doc&Code** e sumarizar os resultados do mesmo. Tal sumarização concluí o produto do projeto. Tal fase conclui o projeto.
 
 [![EAP do Projeto Doc&Code](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap.png)
 
