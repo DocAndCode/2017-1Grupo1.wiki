@@ -1,3 +1,13 @@
+## Sumário
+
+* <sub>[1. Estrutura Analítica do Projeto](#1-estrutura-anal%C3%ADtica-do-projeto)</sub>
+* <sub>[2. Processo de Desenvolvimento do Projeto](#2-processo-de-desenvolvimento-do-projeto)</sub>
+* <sub>[3. Roadmap](#3-roadmap)</sub>
+* <sub>[4. Project Backlog](#4-project-backlog)</sub>
+
+----
+
+
 # Plano de Elaboração do Projeto
 
 O presente documento descreve o planejamento do projeto **Doc&Code** de forma generalista ao longo de todo o ciclo de vida e com alto teor de detalhes para o estado atual do planejamento do projeto. Os estados do planejamento do projeto são definidos de acordo com a fase atual do projeto. A fase de elicitação não é contemplada neste documento.
@@ -5,7 +15,7 @@ O presente documento descreve o planejamento do projeto **Doc&Code** de forma ge
 O estado atual do planejamento é [Pesquisa Preliminar](#pesquisa-preliminar), datado em `14/04/2017`. O responsável pela manutenção deste documento é [Jonathan Moraes](https://github.com/arkye).
 
 Este documento é dívido em quatro seções, são elas:
-1. [Estrutura Analítica do Projeto](#estrutura-analítica-do-projeto): Define as fases e suas respectivas entregas do projeto;
+1. [Estrutura Analítica do Projeto](#1-estrutura-anal%C3%ADtica-do-projeto): Define as fases e suas respectivas entregas do projeto;
 1. [Processo de Desenvolvimento do Projeto](#processo-de-desenvolvimento-do-projeto): Define as principais atividades iterativas para o desenvolvimento do projeto;
 1. [Roadmap](#roadmap): Define a linha do tempo planejado de entregas para a fase atual do projeto e as posteriores;
 1. [Project Backlog](#project-backlog): Define os principais requisitos do projeto e as tarefas planejadas da fase atual do projeto;
