@@ -17,7 +17,7 @@ Este documento é divido em quatro seções, são elas:
 1. [Estrutura Analítica do Projeto](#1-estrutura-anal%C3%ADtica-do-projeto): Define as fases e suas respectivas entregas do projeto;
 1. [Processo de Desenvolvimento do Projeto](#2-processo-de-desenvolvimento-do-projeto): Define as principais atividades iterativas para o desenvolvimento do projeto;
 1. [Roadmap](#3-roadmap): Define a linha do tempo planejado de entregas para a fase atual do projeto e as posteriores;
-1. [Project Backlog](#4-project-backlog): Define os principais requisitos do projeto e as tarefas planejadas da fase atual do projeto;
+1. [Project Backlog](#4-project-backlog): Define os principais requisitos do projeto e as tarefas planejadas da fase atual do projeto.
 
 ## 1. Estrutura Analítica do Projeto
 
@@ -35,9 +35,9 @@ A Estrutura Analítica do Projeto (EAP) é um artefato que subdivide entregas do
 ### 1.1. Pesquisa Preliminar
 
 Fase contemplada para a primeira entrega do projeto. Tem por objetivo criar insumos teóricos e técnicos acerca de técnicas, estudos e processos que tangenciam a verificação e validação de conformidade entre documentação e código de _software_. A [Figura 2](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_1.png) descreve as principais entregas desta fase. São elas:
-1. [Técnicas de Verificação de Conformidade entre Documentação e Código](#técnicas-de-verificação-de-conformidade-entre-documentação-e-código): Catálogo de artigos que contemplam o enunciado e faz parte do contexto do projeto;
-1. [Técnicas de Validação de Conformidade entre Documentação e Código](#técnicas-de-validação-de-conformidade-entre-documentação-e-código): Catálogo de artigos que contemplam o enunciado e faz parte do contexto do projeto;
-1. [Processos de Verificação e Validação de Conformidade entre Documentação e Código](#processos-de-verificação-e-validação-de-conformidade-entre-documentação-e-código): Catálogo de artigos e documentos de projetos e processos que contemplam o enunciado e fazem parte do contexto do projeto;
+1. [Técnicas de Verificação de Conformidade entre Documentação e Código](#111-t%C3%A9cnicas-de-verifica%C3%A7%C3%A3o-de-conformidade-entre-documenta%C3%A7%C3%A3o-e-c%C3%B3digo): Catálogo de artigos que contemplam o enunciado e faz parte do contexto do projeto;
+1. [Técnicas de Validação de Conformidade entre Documentação e Código](#112-t%C3%A9cnicas-de-valida%C3%A7%C3%A3o-de-conformidade-entre-documenta%C3%A7%C3%A3o-e-c%C3%B3digo): Catálogo de artigos que contemplam o enunciado e faz parte do contexto do projeto;
+1. [Processos de Verificação e Validação de Conformidade entre Documentação e Código](#113-processos-de-verifica%C3%A7%C3%A3o-e-valida%C3%A7%C3%A3o-de-conformidade-entre-documenta%C3%A7%C3%A3o-e-c%C3%B3digo): Catálogo de artigos e documentos de projetos e processos que contemplam o enunciado e fazem parte do contexto do projeto.
 
 [![Entregas de Pesquisa Preliminar](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_1.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_1.png)
 
@@ -57,9 +57,9 @@ Tal entrega tem por objetivo documentar processos de verificação e validação
 
 ### 1.2. Análise AS-IS
 
-Última fase contemplada para a primeira entrega do projeto. Tem por objetivo mapear em forma de diagrama de processo e relatos técnicos os processos e técnicas de verificação de conformidade entre documentação e código de _software_ que são atualmente executados por grupos de alunos e pela equipe de docentes nas disciplinas de GPP e MDS do curso de ESW da UnB. Tal mapeamento estará disponível na Wiki do projeto, na página [Mapeamento AS-IS](Mapeamento-AS--IS). O processo e técnicas que serão utilizados para o mapeamento seguirá as diretrizes definidas pelo [BPM CBoK](http://www.abpmp.org/resource/resmgr/Docs/ABPMP_CBOK_Guide__Portuguese.pdf) para análise de processos. A [Figura 3](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_2.png) descreve as principais entregas desta fase. São elas:
-1. [Processos e Técnicas de Verificação de Conformidade entre Documentação e Código](#processos-e-técnicas-de-verificação-de-conformidade-entre-documentação-e-código): Mapeamento dos diferentes processos e técnicas de verificação adotados pelos grupos de alunos;
-1. [Processos e Técnicas de Validação de Conformidade entre Documentação e Código](#processos-e-técnicas-de-verificação-de-conformidade-entre-documentação-e-código): Mapeamento do processo e técnicas de validação adotados pela equipe de docentes.
+Última fase contemplada para a primeira entrega do projeto. Tem por objetivo mapear em forma de diagrama de processo e relatos técnicos os processos e técnicas de verificação de conformidade entre documentação e código de _software_ que são atualmente executados por grupos de alunos e pela equipe de docentes nas disciplinas de GPP e MDS do curso de ESW da UnB. Tal mapeamento estará disponível na Wiki do projeto, na página [Mapeamento AS-IS](Mapeamento-AS---IS). O processo e técnicas que serão utilizados para o mapeamento seguirá as diretrizes definidas pelo [BPM CBoK](http://www.abpmp.org/resource/resmgr/Docs/ABPMP_CBOK_Guide__Portuguese.pdf) para análise de processos. A [Figura 3](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_2.png) descreve as principais entregas desta fase. São elas:
+1. [Processos e Técnicas de Verificação de Conformidade entre Documentação e Código](#121-processos-e-t%C3%A9cnicas-de-verifica%C3%A7%C3%A3o-nos-grupos-de-gppmds): Mapeamento dos diferentes processos e técnicas de verificação adotados pelos grupos de alunos;
+1. [Processos e Técnicas de Validação de Conformidade entre Documentação e Código](#122-processos-e-t%C3%A9cnicas-de-valida%C3%A7%C3%A3o-nas-disciplinas-de-gppmds): Mapeamento do processo e técnicas de validação adotados pela equipe de docentes.
 
 [![Entregas de Análise AS-IS](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_2.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_2.png)
 
@@ -71,14 +71,14 @@ Tal entrega tem por objetivo mapear os diferentes processos e técnicas de verif
 
 #### 1.2.2. Processos e Técnicas de Validação nas Disciplinas de GPP/MDS
 
-Tal entrega tem por objetivo mapear os diferentes processos e técnicas de validação adotados pela equipe de docentes das disciplinas de GPP e MDS. O responsável por geerenciar esta entrega é [Jonathan Rufino](https://github.com/JonathanRufino)
+Tal entrega tem por objetivo mapear os diferentes processos e técnicas de validação adotados pela equipe de docentes das disciplinas de GPP e MDS. O responsável por gerenciar esta entrega é [Jonathan Rufino](https://github.com/JonathanRufino)
 
 ### 1.3. Confecção TO-BE
 
-Primeira fase contemplada para a segunda entrega do projeto. Tem por objetivo desenvolver um melhor processo para verificação e validação de conformidade entre documentação e código de _software_ para grupos de alunos e docentes das disciplinas de GPP e MDS do curso de ESW da UnB. Tal processo estará disponível na Wiki do projeto, na página [Processo TO-BE](Processo-TO--BE). A [Figura 4](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_3.png) descreve as principais entregas desta fase. São elas:
-1. [Lista de Técnicas à Adotar](#): Formalização das técnicas à serem adotadas no processo TO-BE;
-1. [Definição dos Papéis](#): Formalização dos papéis à serem desempenhados no processo TO-BE;
-1. [Definição do Processo](#): Desenvolvimento do processo TO-BE, contemplando as técnicas e papéis formalizadas anteriormente.
+Primeira fase contemplada para a segunda entrega do projeto. Tem por objetivo desenvolver um melhor processo para verificação e validação de conformidade entre documentação e código de _software_ para grupos de alunos e docentes das disciplinas de GPP e MDS do curso de ESW da UnB. Tal processo estará disponível na Wiki do projeto, na página [Processo TO-BE](Processo-TO-BE). A [Figura 4](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_3.png) descreve as principais entregas desta fase. São elas:
+1. [Lista de Técnicas à Adotar](#131-lista-de-t%C3%A9cnicas-%C3%A0-adotar): Formalização das técnicas à serem adotadas no processo TO-BE;
+1. [Definição dos Papéis](#132-defini%C3%A7%C3%A3o-dos-pap%C3%A9is): Formalização dos papéis à serem desempenhados no processo TO-BE;
+1. [Definição do Processo](#133-defini%C3%A7%C3%A3o-do-processo): Desenvolvimento do processo TO-BE, contemplando as técnicas e papéis formalizadas anteriormente.
 
 [![Entregas de Confecção TO-BE](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_3.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_3.png)
 
@@ -86,7 +86,7 @@ Primeira fase contemplada para a segunda entrega do projeto. Tem por objetivo de
 
 #### 1.3.1. Lista de Técnicas à Adotar
 
-Tal entrega tem por objetivo selecionar as técnicas identificadas na fase de [Análise AS-IS](#) que melhores se adequam ao contexto do processo TO-BE, de forma que, ao executar tal técnica, possa melhorar a conformidade entre documentação e código. O responsável por gerenciar esta entrega é [Tâmara Barbosa](https://github.com/tamarabarbosa).
+Tal entrega tem por objetivo selecionar as técnicas identificadas na fase de [Análise AS-IS](#12-an%C3%A1lise-as-is) que melhores se adequam ao contexto do processo TO-BE, de forma que, ao executar tal técnica, possa melhorar a conformidade entre documentação e código. O responsável por gerenciar esta entrega é [Tâmara Barbosa](https://github.com/tamarabarbosa).
 
 #### 1.3.2. Definição dos Papéis
 
@@ -99,10 +99,10 @@ Tal entrega tem por objetivo desenvolver o processo TO-BE, sumarizando todos os 
 ### 1.4. Definição de Ferramentas
 
 Segunda e última fase contemplada para a segunda entrega do projeto. Tem por objetivo inserir ferramentas que permitam uma melhor execução do processo TO-BE para o contexto das disciplinas de GPP e MDS do curso de ESW da UnB. Tais ferramentas escolhidas estarão definidas na Wiki do projeto, na página [Ferramentas do Processo](Ferramentas-do-Processo). A [Figura 5](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_4.png) descreve as principais entregas desta fase. São elas:
-1. [Catálogo de Funcionalidades Nativas do Github](#): Mapeamento das diferentes ferramentas disponíveis nativamente na plataforma Github que podem ser integradas ao processo TO-BE;
-1. [Catálogo de Funcionalidades de Extensões do Github](#): Mapeamento das diferentes ferramentas disponíveis como extensões na plataforma Github que podem ser integradas ao processo TO-BE;
-1. [Lista de Ferramentas para Atividades do Processo](#): Seleção das ferramentas mapeadas para inserção no processo TO-BE;
-1. [Formalização do Processo com Ferramentas](#): Formalização através de manuais anexados às diferentes atividades do processo TO-BE.
+1. [Catálogo de Funcionalidades Nativas do Github](#141-cat%C3%A1logo-de-funcionalidades-nativas-do-github): Mapeamento das diferentes ferramentas disponíveis nativamente na plataforma Github que podem ser integradas ao processo TO-BE;
+1. [Catálogo de Funcionalidades de Extensões do Github](#142-cat%C3%A1logo-de-funcionalidades-de-extens%C3%B5es-do-github): Mapeamento das diferentes ferramentas disponíveis como extensões na plataforma Github que podem ser integradas ao processo TO-BE;
+1. [Lista de Ferramentas para Atividades do Processo](#143-lista-de-ferramentas-para-atividades-do-processo): Seleção das ferramentas mapeadas para inserção no processo TO-BE;
+1. [Formalização do Processo com Ferramentas](#144-formaliza%C3%A7%C3%A3o-do-processo-com-ferramentas): Formalização através de manuais anexados às diferentes atividades do processo TO-BE.
 
 [![Entregas de Definição de Ferramentas](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_4.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_eap_4.png)
 
@@ -154,15 +154,19 @@ O processo de desenvolvimento do projeto é feito de acordo com as diretrizes do
 
 ### 2.1. Papéis
 
-Dois papéis foram definidos pelo docente da disciplina, e são contemplados no processo conforme descrito à seguir.
+Dois papéis foram definidos pelo docente da disciplina, e são contemplados no processo conforme descritos à seguir:
 
 #### 2.1.1. Integrante
 
-Responsável pelo planejamento, execução e melhoria do processo de desenvolvimento. Responsável pelo desenvolvimento e manutenção dos artefatos produzidos, incluindo requisitos e produtos.
+* Responsável pelo planejamento, execução e melhoria do processo de desenvolvimento;
+* Responsável pelo desenvolvimento e manutenção dos artefatos produzidos, incluindo requisitos e produtos.
 
-#### 2.1.2.
+#### 2.1.2. Líder
 
-Responsável pela organização das reuniões. Responsável pelo controle do planejamento do projeto. Responsável pelo gerenciamento do desenvolvimento do projeto. Responsável pela coleta de métricas da equipe do projeto.
+* Responsável pela organização das reuniões;
+* Responsável pelo controle do planejamento do projeto;
+* Responsável pelo gerenciamento do desenvolvimento do projeto;
+* Responsável pela coleta de métricas da equipe do projeto.
 
 ### 2.2. Atividades
 
@@ -191,10 +195,10 @@ Monitoramento da atividade de de execução da _Sprint_. Tem por objetivo coleta
 	* [Sprint Backlog](https://github.com/fga-verival/2017-1Grupo1/issues#boards): Conjunto de tarefas priorizadas durante o planejamento da _sprint_;
 	* [Project Burndown](https://github.com/fga-verival/2017-1Grupo1/wiki#reports?report=burndown): Gráfico que estabelece o quanto do planejado foi realizado e o quanto resta realizar (no contexto do projeto como um todo);
 	* _Feedbacks_ do estado de desenvolvimento das tarefas: Através do canal principal de comunicação, os integrantes informam o estado atual das tarefas. Tais informações auxiliam o líder a tomar decisões de mitigação de riscos durante a _sprint_;
-	* Atualizações dos checklists das tarefas: Através das tarefas contidas no _backlog_ da _sprint_, os integrantes sinalizam quais sub-tarefas já foram realizadas. Tais atualizações auxiliam o líder a tomar decisões de mitigação de riscos durante a _sprint_;
+	* Atualizações dos checklists das tarefas: Através das tarefas contidas no _backlog_ da _sprint_, os integrantes sinalizam quais sub-tarefas já foram realizadas. Tais atualizações auxiliam o líder a tomar decisões de mitigação de riscos durante a _sprint_.
 * Os principais artefatos de saída são:
 	* [Project Burndown](https://github.com/fga-verival/2017-1Grupo1/wiki#reports?report=burndown): Gráfico que estabelece o quanto do planejado foi realizado e o quanto resta realizar (no contexto do projeto como um todo);
-	* [Sprint Backlog](https://github.com/fga-verival/2017-1Grupo1/issues#boards): Conjunto de tarefas priorizadas durante o planejamento da _sprint_;
+	* [Sprint Backlog](https://github.com/fga-verival/2017-1Grupo1/issues#boards): Conjunto de tarefas priorizadas durante o planejamento da _sprint_.
 
 #### 2.2.4. Revisão da Sprint
 
@@ -221,7 +225,7 @@ O _roadmap_ do projeto é um artefato de gerenciamento que descreve em forma de 
 
 [![Roadmap do Projeto](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_roadmap.png)](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/doccode_roadmap.png)
 
-	Figura 7: _Roadmap_ do Projeto
+	Figura 7: Roadmap do Projeto
 
 ### 3.1. Marcos do Projeto
 
@@ -233,9 +237,9 @@ Atualmente, há quatro marcos definidos para o projeto e são descritos à segui
 * **Tipo de Marco**: Apresentação
 * **Responsável**: [Jonathan Moraes](https://github.com/arkye)
 * **Principais Metas**:
-	1. Elicitação Definida;
-	1. Processos de Verificação e Validação Pesquisados e Catalogados;
-	1. Técnicas de Verificação e Validação Pesquisadas e Catalogadas;
+	1. Elicitação definida;
+	1. Processos de verificação e validação pesquisados e catalogados;
+	1. Técnicas de verificação e validação pesquisadas e catalogadas;
 	1. Formalização AS-IS de GPP/MDS.
 
 #### 3.1.2. Confecção TO-BE
@@ -245,20 +249,20 @@ Atualmente, há quatro marcos definidos para o projeto e são descritos à segui
 * **Versão do Produto**: 1.0
 * **Responsável**: [Jonathan Moraes](https://github.com/arkye)
 * **Principais Metas**:
-	1. Formalização das Técnicas;
-	1. Definição dos Papéis;
-	1. Definição da versão 1.0 do Processo.
+	1. Formalização das técnicas;
+	1. Definição dos papéis;
+	1. Definição da versão 1.0 do **Doc&Code**.
 
-#### 3.1.3. Confecção TO-BE
+#### 3.1.3. Definição de Ferramentas
 
 * **Data-Limite**: 08 de Junho de 2017
 * **Tipo de Marco**: Desenvolvimento
 * **Versão do Produto**: 1.1
 * **Responsável**: [Jonathan Moraes](https://github.com/arkye)
 * **Principais Metas**:
-	1. Catálogo de Ferramentas;
-	1. Definição das Ferramentas;
-	1. Definição da versão 1.1 do Processo.
+	1. Catálogo de ferramentas;
+	1. Definição das ferramentas;
+	1. Definição da versão 1.1 do **Doc&Code**.
 
 #### 3.1.4. Primeira Entrega do Projeto
 
@@ -270,8 +274,8 @@ Atualmente, há quatro marcos definidos para o projeto e são descritos à segui
 ## 4. Project Backlog
 
 O _Project Backlog_ é o catálogo de requisitos do projeto, conforme descrito no [Scrum](https://www.scrum.org/resources/what-is-scrum). Para cada _sprint_, tais requisitos são priorizados e extraídos para o _Sprint Backlog_, mantidos na seção de [issues](https://github.com/fga-verival/2017-1Grupo1/issues) do repositório do projeto. O responsável pelo gerenciamento dos requisitos do projeto é [Jonathan Moraes](https://github.com/arkye). Requisitos podem ser divididos em duas categorias, são eles:
-* [Épicos](#): Conjunto de tarefas, que em conjunto proporcionam entrega de grande valor para o projeto;
-* [Tarefas](#): Requisitos que ao serem desenvolvidos acrescentam valor à um épico definido.
+* [Épicos](#41-%C3%89picos): Conjunto de tarefas que somados proporcionam entrega de grande valor para o projeto;
+* [Tarefas](#42-tarefas): Requisitos que ao serem desenvolvidos acrescentam valor à um épico definido.
 
 ### 4.1. Épicos
 
@@ -286,7 +290,7 @@ O _Project Backlog_ é o catálogo de requisitos do projeto, conforme descrito n
 #### E3: Doc&Code 1.0
 
 * **Valor do Épico**: Altíssimo
-* **Tarefas**: [E3T06](#), [E3T07](#), [E3T08](#)
+* **Tarefas**: [E3T06](#e3t06---selecionar-t%C3%A9cnicas), [E3T07](#e3t07---definir-pap%C3%A9is), [E3T08](#e3t08---definir-processo)
 * **Pontuação**: 23 pontos
 * **Sprints Destinadas ao Épico**:
 	* **Sprint 3**: 24/04/2017 ~ 03/05/2017 (8 dias úteis)
@@ -296,7 +300,7 @@ O _Project Backlog_ é o catálogo de requisitos do projeto, conforme descrito n
 #### E4: Doc&Code 1.1
 
 * **Valor do Épico**: Alto
-* **Tarefas**: [E4T09](#), [E4T10](#), [E4T11](#), [E4T12](#)
+* **Tarefas**: [E4T09](#e4t09---catalogar-funcionalidades-nativas), [E4T10](#e4t10---catalogar-funcionalidades-de-extens%C3%B5es), [E4T11](#e4t11---selecionar-ferramentas), [E4T12](#e4t12---definir-atualiza%C3%A7%C3%A3o-do-processo)
 * **Pontuação**: 17 pontos
 * **Sprints Destinadas ao Épico**:
 	* **Sprint 5**: 17/05/2017 ~ 26/05/2017 (8 dias úteis)
