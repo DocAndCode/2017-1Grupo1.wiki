@@ -264,7 +264,7 @@ Atualmente, há quatro marcos definidos para o projeto e são descritos à segui
 	1. Definição das ferramentas;
 	1. Definição da versão 1.1 do **Doc&Code**.
 
-#### 3.1.4. Primeira Entrega do Projeto
+#### 3.1.4. Segunda Entrega do Projeto
 
 * **Data de Realização**: 12 de Junho de 2017
 * **Tipo de Marco**: Apresentação
