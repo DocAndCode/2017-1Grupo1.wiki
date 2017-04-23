@@ -20,7 +20,7 @@ Outra forma possível de solucionar nosso problema(LINK DO PROBLEMA), é utiliza
 
 Gerência dos Requisitos está associada ao processo de acompanhar a evolução dos requisitos ao longo do processo de desenvolvimento; entre outras atividades, implica em manter registro do status de cada requisito em relação ao desenvolvimento, em relação ao a modificações aceitas. Já a Gerência por Requisitos, comumente denominada de Gerência de Requisitos, está associada ao processo de controlar todo processo de desenvolvimento tendo como referência a baseline de requisitos; os requisitos são a base para a definição da arquitetura do sistema, para a implementação propriamente dita, para a geração dos casos de testes e para validação do sistema junto ao usuário(SAYÃO, 2005, ADAPTADO). Nesse caso seria também possível sugerir um processo de gerenciamento dos requisitos que contemplasse a conformidade entre código e documentação utilizada pelos grupos de GPP e MDS, citados no objetivo geral (LINK TMB).
 
-Portanto, temos duas soluções plausíveis, um processo de gerência por requisitos e a utilização de um extrator de funcionamento do código que gerasse artefatos para nutrir uma Engenharia Reversa de informações. Vindos de lados opostos, os dois podem ser eficientes tal que adaptados ao contexto proposto.
+Portanto, temos duas soluções plausíveis, um processo de gerência por requisitos e o outro a utilização de um extrator de informações do código que gerasse artefatos através de Engenharia Reversa para atualização de qualquer artefato. Vindos de lados opostos, os dois podem ser eficientes tal que adaptados ao contexto proposto.
 
 # Referências
 
