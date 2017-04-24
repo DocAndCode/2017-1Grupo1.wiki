@@ -1,4 +1,4 @@
-O Github permite que você crie ou configure integrações que interagem com determinados eventos da aplicação. Isso pode ser usado para atualizar uma analise estatica, ativar compilações de CI, atualizar uma imagem de backup ou até mesmo implantar em seu servidor de produção. Com esse leque de possibilidades existem extensões adicionadas ao navegador web e integradas à plataforma que podem vir a ser uteis no decorrer desse projeto. Abaixo estão listadas algumas da que mais se aproximam da proposta.
+O Github permite que você crie ou configure integrações que interagem com determinados eventos da aplicação. Isso pode ser usado para atualizar uma análise estática, ativar compilações de CI, atualizar uma imagem de backup ou até mesmo implantar em seu servidor de produção. Com esse leque de possibilidades existem extensões adicionáveis ao navegador web e integráveis à plataforma que podem vir a ser uteis no decorrer desse projeto. Abaixo estão listadas algumas da que mais se aproximam da proposta.
 
 
 ## [Codecov: Code Coverage Overlay](https://codecov.io)
