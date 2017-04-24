@@ -10,7 +10,7 @@ O objetivo geral aqui tratado, refere-se a uma visão mais ampla da problemátic
 
 ## 2. Objetivo Geral
 
-As disciplinas de GPP e MDS, são integradas no campus com o intuito de entregar ao final de cade período letivo, softwares feitos em grupos de em média dez pessoas, dentre o qual estão gerentes e desenvolvedores. Tendo em vista algumas inconsistências entre documentação e código percebida no decorrer dos semestres nos projetos desenvolvidos nas disciplinas de GPP e MDS, o presente trabalho tem como objetivo geral aplicar um processo bem definido de verificação e validação entre os artefatos documentais e de código produzidos, de forma a garantir para estes uma maior conformidade de um para com outro.
+As disciplinas de GPP e MDS, são integradas no campus com o intuito de entregar ao final de cada período letivo, softwares feitos em grupos de em média dez pessoas, dentre o qual estão gerentes e desenvolvedores. Tendo em vista algumas inconsistências entre documentação e código percebida no decorrer dos semestres nos projetos desenvolvidos nas disciplinas de GPP e MDS, o presente trabalho tem como objetivo geral aplicar um processo bem definido de verificação e validação entre os artefatos documentais e de código produzidos, de forma a garantir para estes uma maior conformidade de um para com outro, bem como uma apresentação condizente dos projetos produzidos.
 
 ## 3. Justificativa
 
