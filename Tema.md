@@ -1,8 +1,8 @@
 ## Sumário
 
-<sub>[1. Problemática](#1-Problemática)</sub><br>
-<sub>[2. Processo Genérico de Verificação & Validação](#2-Processo-Genérico-de-Verificação-&-Validação)</sub><br>
-<sub>[3. Aplicação em Projeto Real](#3-Aplicação-em-Projeto-Real)</sub><br>
+<sub>[1. Problemática](#1-problemática)</sub><br>
+<sub>[2. Processo Genérico de Verificação & Validação](#2-processo-genérico-de-verificação-&-validação)</sub><br>
+<sub>[3. Aplicação em Projeto Real](#3-aplicação-em-projeto-real)</sub><br>
 
 ## Siglas
 
