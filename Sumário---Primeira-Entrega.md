@@ -2,7 +2,7 @@
 
 1. [Tema](Tema)
 1. [Problema](Problema)
-1. [Objetivos](Objetivos)
+1. [Proposta de Solução](Proposta-de-Solução)
 1. [Planejamento](Plano-de-Elaboração-do-Projeto)
 1. [Definições da Aplicação](Definições)
 
