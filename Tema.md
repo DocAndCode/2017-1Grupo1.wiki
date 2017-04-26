@@ -4,6 +4,8 @@
 <sub>[2. Processo Genérico de Verificação & Validação](#2-processo-gen%C3%A9rico-de-verifica%C3%A7%C3%A3o--valida%C3%A7%C3%A3o)</sub><br>
 <sub>[3. Aplicação em Projeto Real](#3-aplicação-em-projeto-real)</sub><br>
 
+----
+
 ## Siglas
 
 | Siglas | Significado                                                                                  |

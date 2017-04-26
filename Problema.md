@@ -1,7 +1,7 @@
 ## Sumário
 
 <sub>[1. Introdução](#1-introdução)</sub><br>
-<sub>[2. Diagrama de Causa e Efeito (_Fishbone_)](#2-diagrama-de-causa-e-efeito-(fishbone))</sub><br>
+<sub>[2. Diagrama de Causa e Efeito (_Fishbone_)](#2-diagrama-de-causa-e-efeito-fishbone)</sub><br>
 
 ----
 
