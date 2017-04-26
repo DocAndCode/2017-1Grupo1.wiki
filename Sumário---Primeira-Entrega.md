@@ -6,4 +6,4 @@
 1. [Planejamento](Plano-de-Elaboração-do-Projeto)
 1. [Definições da Aplicação](Definições)
 
-* [Apresentação](/project/doccode_aps_1.pdf)
+* [Apresentação](https://github.com/fga-verival/2017-1Grupo1/project/doccode_aps_1.pdf)
