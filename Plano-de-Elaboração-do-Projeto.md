@@ -7,6 +7,17 @@
 
 ----
 
+## Siglas
+
+| Siglas | Significado |
+|--------|-------------|
+| ESW | Engenharia de _Software_ |
+| GPP | Gestão de Portifólios e Projetos de _Software_ |
+| MDS | Métodos de Desenvolvimento de _Software_ |
+| PDCA | _Plan-Do-Check-Act_ |
+| TI | Tecnologia da Informação |
+| UnB | Universidade de Brasília |
+
 # Plano de Elaboração do Projeto
 
 O presente documento descreve o planejamento do projeto **Doc&Code** de forma generalista ao longo de todo o ciclo de vida e com alto teor de detalhes para o estado atual do planejamento do projeto. Os estados do planejamento do projeto são definidos de acordo com a fase atual do projeto. A fase de elicitação não é contemplada neste documento.
