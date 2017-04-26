@@ -1,7 +1,7 @@
 ## Sumário
 
 [1. Introdução](#introdução)<br>
-[2. Diagrama de Causa e Efeito (_Fishfone_)](#diagrama-de-causa-e-efeito-fishbone)<br>
+[2. Diagrama de Causa e Efeito (_Fishbone_)](#diagrama-de-causa-e-efeito-fishbone)<br>
 [2.1 Problema](#problema)<br>
 [2.2 Causas](#causas)<br>
 [2.2.1 Recursos Humanos](#recursos-humanos)<br>
