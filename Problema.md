@@ -9,8 +9,8 @@
 
 | Siglas | Significado |
 |--------|-------------|
-| MDS | Métodos de Desenvolvimento de _Software_ |
 | GPP | Gestão de Portifólios e Projetos de _Software_ |
+| MDS | Métodos de Desenvolvimento de _Software_ |
 | R1 | _Release_ 1 |
 | R2 | _Release_ 2 |
 
