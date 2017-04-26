@@ -1,15 +1,18 @@
 ## Sumário
 
-[1. Introdução](#introdução)<br>
-[2. Diagrama de Causa e Efeito (_Fishbone_)](#diagrama-de-causa-e-efeito-fishbone)<br>
-[2.1 Problema](#problema)<br>
-[2.2 Causas](#causas)<br>
-[2.2.1 Recursos Humanos](#recursos-humanos)<br>
-[2.2.2 Tempo](#tempo)<br>
-[2.2.3 Inexperiência dos Alunos](#inexperiencia-dos-alunos)<br>
-[2.2.4 Monodisciplinaridade](#monodisciplinaridade)<br>
+<sub>[1. Introdução](#1-introdução)</sub><br>
+<sub>[2. Diagrama de Causa e Efeito (_Fishbone_)](#2-diagrama-de-causa-e-efeito-(fishbone))</sub><br>
 
 ----
+
+## Siglas
+
+| Siglas | Significado |
+|--------|-------------|
+| MDS | Métodos de Desenvolvimento de _Software_ |
+| GPP | Gestão de Portifólios e Projetos de _Software_ |
+| R1 | _Release_ 1 |
+| R2 | _Release_ 2 |
 
 ## 1. Introdução
 
