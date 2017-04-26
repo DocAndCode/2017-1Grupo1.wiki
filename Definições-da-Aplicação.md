@@ -1,7 +1,7 @@
 ## Sumário
 
-<sub>[1. Github - Funcionalidades Nativas](#)</sub><br>
-<sub>[2. Github - Extensões](#)</sub><br>
+<sub>[1. Github - Funcionalidades Nativas](#1-github---funcionalidades-nativas)</sub><br>
+<sub>[2. Github - Extensões](#2-github---extens%C3%B5es)</sub><br>
 
 ----
 
