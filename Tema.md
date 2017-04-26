@@ -1,4 +1,10 @@
-### Siglas
+## Sumário
+
+<sub>[1. Problemática](#1-Problemática)</sub><br>
+<sub>[2. Processo Genérico de Verificação & Validação](#2-Processo-Genérico-de-Verificação-&-Validação)</sub><br>
+<sub>[3. Aplicação em Projeto Real](#3-Aplicação-em-Projeto-Real)</sub><br>
+
+## Siglas
 
 | Siglas | Significado                                                                                  |
 |--------|----------------------------------------------------------------------------------------------|
@@ -9,14 +15,14 @@
 | SSEP   | Software Systems Engineering Process TWINS Tank Waste Information Network System             |
 | V&V    | Verificação e Validação                                                                      |
 
-### Problemática
+# 1. Problemática
 Atividades de verificação e validação são essenciais no decorrer do processo de desenvolvimento de software. Entretanto, é bastante generalizada a ideia de que só se deve avaliar a qualidade do software ao final do processo através de atividades de testes (JINO; MALDONADO; DELAMARO, 2007). Sendo assim, a existência de defeitos e inconsistências entre a documentação e código do produto, no decorrer do desenvolvimento, é inevitável. Uma vez que só se validará no final do processo.
 
 É importante resaltar a diferencia entre verificação e validação. Verificação tem como objetivo assegurar a consistência, completitude e corretitude do produto em cada fase e entre fases consecutivas do ciclo de vida do software, isto é, verificar se o ciclo de desenvolvimento está sendo utilizado da forma correta. Por outro lado a validação busca assegurar que o produto final corresponda aos requisitos do usuário, isto é, se o produto desenvolvido é o que o cliente espera(Pressman, 2006).
 
 Pode-se atribuir esse fato, que há inconsistências entre a documentação e código do produto, ao fato de que na maioria dos processos de desenvolvimento a validação da conformidade entre documentação e código não tem um atividade definida no decorrer do processo. Sendo assim, um processo com etapas de validação definidas definidas podem resultar em produtos mais coerentes em relação à documentação do projeto.
 
-### Processo genérico de V&V
+# 2. Processo Genérico de Verificação & Validação
 
 Segundo a ISO 9001 de 2008 um processo, é um conjunto de atividades que juntas resultam em um produto final. Essas atividades podem consumir recursos, geram resultados finais e/ou parciais, utilização de técnicas e ferramentas para a execução das atividades, cada atividade possui um responsável e possuem a capacidade de ser avaliado, isto é, se o processo está sendo bem executado ou não(JINO; MALDONADO; DELAMARO, 2007).
 
@@ -28,13 +34,13 @@ Conforme falado no primeiro parágrafo dessa sessão, é necessário a definiç�
 
 De uma forma geral um processo de V&V deve ter atividades definidas, bem como suas entradas e saídas, a definição dos métodos que serão utilizados e o registro, monitoramento e analise dos resultados obtidos.
 
-### Aplicações em projetos reais
+# 3. Aplicação em Projeto Real
 
 Conforme foi exposto na sessão anterior, o processo de V&V, segundo a teoria, não é explicado de forma detalhada. Há apenas um direcionamento de como deve ser realizado, levantando-se as macro atividades desse processo. Está sessão traz algumas referências de projetos reais onde ocorreram o estabelecimento de processo de V&V. Assim teremos por base o referências teórico (processo genérico) e um referencial prático para a elaboração do processo proposto nesse trabalho que tem como objetivo garantir a conformidade entre documentação e código.
 
-#### Departamento de energia do EUA
+## 3.1 Departamento de Energia dos EUA
 
-O departamento de energia do Estado Unidos da América desenvolveu um processo de V&V para ser executado nos software desenvolvidos pelo departamento. O diagrama a seguir mostra o fluxo de atividades realizadas deste processo e uma tabela detalhando cada atividade.
+O departamento de energia dos Estado Unidos da América desenvolveu um processo de V&V para ser executado nos software desenvolvidos pelo departamento. O diagrama a seguir mostra o fluxo de atividades realizadas deste processo e uma tabela detalhando cada atividade.
 
 ![](imagens/us-process.png)
 
@@ -57,10 +63,9 @@ O departamento de energia do Estado Unidos da América desenvolveu um processo d
 | Quality Engineer     | 15 | Review and approve the ATPR, resolving comments with the Tester as needed.                                                                                                                                                                                                                                                                                    |
 | Project Manager      | 16 | Maintain a file copy of the completed and approved ATPR.                                                                                                                                                                                                                                                                                                      |
 
+## Referências
 
-### Referências
-
-* JINO, Mario; MALDONADO, José Carlos; DELAMARO, Marcio Eduardo. Introdução ao Teste de Software, Ed. Campus, 2007 
+* JINO, Mario; MALDONADO, José Carlos; DELAMARO, Marcio Eduardo. Introdução ao Teste de Software, Ed. Campus, 2007
 * Pressman, Roger S.Engenharia de Software, Mcgraw Hill, 2006
 * ISO 9001. Quality management systems -- Requirements. 2008. Disponível em <https://www.iso.org/standard/46486.html> acessado em 18 de abril de 2017 ás 18:55
 * U.S. Department of Energy. Software Verification and Validation Procedure. 2008
