@@ -11,5 +11,5 @@ Fábrica de _software_ é um ambiente de desenvolvimento configurado para apoiar
 * Bourque, Pierre, & Fairley, Richard E. (2014). _Guide to the Software Engineering Body of Knowledge_. IEEE.
 * Ghezzi, Carlo, & Jazayeri, Mehdi, & Mandrioli, Dino (2002). _Fundamentals of Software Engineering_. Prentice Hall.
 * Greenfield, Jack, & Short, Keith, & Cook, Steve, & Kent, Stuart (2004). _Software Factories: Assembling Applications with Patterns, Models, Frameworks, and Tools_. Microsoft Corporation.
-* Bemer, R. W. (1969). _Position papers for Panel Discussion: The economics of Program Production". A. J. H. Morrell.
+* Bemer, R. W. (1969). _Position papers for Panel Discussion: The economics of Program Production_. A. J. H. Morrell.
 * Cusumano, M. A. (1989). _The Software Factory: A Historical Interpretation_. IEEE.
