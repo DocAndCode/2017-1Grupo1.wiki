@@ -92,7 +92,7 @@ Verificar se o código/arquitetura segue os padrões definidos pelo cliente/time
 #### Verificação da implementação e cobertura dos testes de unidade
 Verificar se os testes unitários atingiram um grau de cobertura mínimo de X% do código do componente.
 
-3. Processo
+# 3. Processo
 
 ![Processo](https://github.com/fga-verival/2017-1Grupo1/wiki/imagens/process_v_factory.png)
 
@@ -106,7 +106,7 @@ Verificar se os testes unitários atingiram um grau de cobertura mínimo de X% d
 * Plano de Teste: Terá o planejamento dos testes juntamente com os casos de testes, regras de negócio, tudo que deve ser testado, juntamente com valores de referências e expectativas sobre os resultados.
 * Resultados do teste: Resultados do teste que serão avaliados pelo gerente de teste.
 
-4. Conclusão
+# 4. Conclusão
 
 Escrever uma conclusão.
 
