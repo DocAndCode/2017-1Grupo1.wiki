@@ -108,7 +108,7 @@ Verificar se os testes unitários atingiram um grau de cobertura mínimo de X% d
 
 # 4. Conclusão
 
-Escrever uma conclusão.
+Com base nos resultados obtidos no estudo das atividades gerais, de um processo de verificação e validação de _software_ dentro do MPS-Br, podemos afirmar que é possível aplicar no contexto de Fábrica de _Software_ as atividades inerentes a esse processo. Como resultado, esse estudo apresentou um processo de Verificação e Validação de _software_ para o contexto de Fábrica de _Software_, contemplando todo o ciclo de vida do desenvolvimento do produto.
 
 # Referências
 
