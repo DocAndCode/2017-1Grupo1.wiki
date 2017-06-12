@@ -26,3 +26,13 @@ Com a mentalidade do banco de perfil em mente são definidos os seguintes objeti
 
 Na figura a seguir, os modulos da aplicação estão todos representados.
 ![](resources/app-mindmap.png)
+
+Como podemos analisar da imagem acima, a aplicação é composta por 6(seis) grandes módulos. São eles:
+
+* Manter Perfis
+* Manter Contratos
+* Manter Competências
+* Manter Documentos
+* Manter Colaboradores
+* Realizar login
+
