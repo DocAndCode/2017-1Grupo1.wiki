@@ -197,7 +197,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 
 * **Descrição**: Lista de competências exclusivas do contrato
 * **Nome no Código-Fonte**: `competencies`
-* **Tipo**: Lista de [Competências](#competência)
+* **Tipo**: Lista de Competências
 * **Regras de Negócio**:
 	1. Deve ser um campo opcional;
 	1. Deve ser inicializado vazio.
@@ -206,7 +206,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 
 * **Descrição**: Lista de perfis exclusivas do contrato
 * **Nome no Código-Fonte**: `profiles`
-* **Tipo**: Lista de [Perfis](#perfil)
+* **Tipo**: Lista de Perfis
 * **Regras de Negócio**:
 	1. Deve ser um campo opcional;
 	1. Deve ser inicializado vazio;
@@ -215,7 +215,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 
 * **Descrição**: Lista de arquivos do contrato
 * **Nome no Código-Fonte**: `documents`
-* **Tipo**: Lista de [Documentos](#documento)
+* **Tipo**: Lista de Documentos
 * **Regras de Negócio**:
 	1. Deve ser um campo opcional;
 	1. Deve ser inicializado vazio;
@@ -225,7 +225,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 
 1. Entidade só pode ser removida se atributos Perfis e Competências forem nulos;
 1. Entidade, ao ser removida, deve remover todos os documentos associados, se existirem;
-1. Entidade só pode ser criada pelo grupo de usuários [gestor](usuários#gestor);
-1. Entidade só pode ser alterada pelo grupo de usuários [gestor](usuários#gestor);
-1. Entidade pode ser visualizada por qualquer grupo de usuários diferente de [visitante](usuários#visitante).
+1. Entidade só pode ser criada pelo grupo de usuários gestor;
+1. Entidade só pode ser alterada pelo grupo de usuários gestor;
+1. Entidade pode ser visualizada por qualquer grupo de usuários diferente de visitante.
 
