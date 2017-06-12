@@ -41,17 +41,14 @@ Como podemos analisar da imagem acima, a aplicação é composta por 6(seis) gra
 Para o desenvolvimento do plano de teste, foi selecionado o módulo de *Contratos*.
 
 ### Descrição da entidade selecionada
-Esta página visa descrever a entidade contrato no contexto do [modelo](modelo) da arquitetura do sistema.
-
-# Descrição
 
 Acordo formal entre o Ministério e terceiros, nas quais formalizam competências e perfis.
 
-No código-fonte do projeto, contrato é descrito na classe [Contract](../blob/master/src/main/java/br/unb/itrac/model/Contract.java).
+No código-fonte do projeto, contrato é descrito na classe Contract.
 
-# Atributos
+#### Atributos
 
-## Identificador Único
+##### Identificador Único
 
 * **Descrição**: Valor incremental que identifica a entidade no sistema
 * **Nome no Código-Fonte**: `id`
@@ -61,7 +58,7 @@ No código-fonte do projeto, contrato é descrito na classe [Contract](../blob/m
 	1. Deve partir do valor 1, para a primeira entidade criada;
 	1. Para cada entidade seguinte, o valor associado deve ser o valor da entidade anterior acrescido em 1.
 
-## Nome
+##### Nome
 
 * **Descrição**: O nome do contrato
 * **Nome no Código-Fonte**: `name`
@@ -102,7 +99,7 @@ No código-fonte do projeto, contrato é descrito na classe [Contract](../blob/m
 		```
 	1. Deve possuir tamanho máximo de 200 caracteres.
 
-## Descrição
+##### Descrição
 
 * **Descrição**: Resumo acerca do contrato
 * **Nome no Código-Fonte**: `description`
@@ -143,7 +140,7 @@ No código-fonte do projeto, contrato é descrito na classe [Contract](../blob/m
 		```
 	1. Deve possuir tamanho máximo de 250 caracteres.
 
-## Nome do Supervisor
+##### Nome do Supervisor
 
 * **Descrição**: Nome do responsável pelas informações fornecidas acerca do contrato
 * **Nome no Código-Fonte**: `supervisorName`
@@ -196,7 +193,7 @@ No código-fonte do projeto, contrato é descrito na classe [Contract](../blob/m
 		```
 	1. Deve possuir tamanho máximo de 100 caracteres.
 
-## Competências
+##### Competências
 
 * **Descrição**: Lista de competências exclusivas do contrato
 * **Nome no Código-Fonte**: `competencies`
@@ -205,7 +202,7 @@ No código-fonte do projeto, contrato é descrito na classe [Contract](../blob/m
 	1. Deve ser um campo opcional;
 	1. Deve ser inicializado vazio.
 
-## Perfis
+##### Perfis
 
 * **Descrição**: Lista de perfis exclusivas do contrato
 * **Nome no Código-Fonte**: `profiles`
@@ -214,7 +211,7 @@ No código-fonte do projeto, contrato é descrito na classe [Contract](../blob/m
 	1. Deve ser um campo opcional;
 	1. Deve ser inicializado vazio;
 
-## Documentos
+##### Documentos
 
 * **Descrição**: Lista de arquivos do contrato
 * **Nome no Código-Fonte**: `documents`
@@ -224,12 +221,11 @@ No código-fonte do projeto, contrato é descrito na classe [Contract](../blob/m
 	1. Deve ser inicializado vazio;
 	1. Deve armazenar arquivos apenas no formato PDF.
 
-# Regras de Negócio
+### Regras de Negócio
 
 1. Entidade só pode ser removida se atributos Perfis e Competências forem nulos;
 1. Entidade, ao ser removida, deve remover todos os documentos associados, se existirem;
 1. Entidade só pode ser criada pelo grupo de usuários [gestor](usuários#gestor);
 1. Entidade só pode ser alterada pelo grupo de usuários [gestor](usuários#gestor);
 1. Entidade pode ser visualizada por qualquer grupo de usuários diferente de [visitante](usuários#visitante).
-
 
