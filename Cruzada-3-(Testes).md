@@ -229,3 +229,4 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 1. Entidade só pode ser alterada pelo grupo de usuários gestor;
 1. Entidade pode ser visualizada por qualquer grupo de usuários diferente de visitante.
 
+## Estratégias de Teste
