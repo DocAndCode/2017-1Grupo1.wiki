@@ -22,4 +22,7 @@ Com a mentalidade do banco de perfil em mente são definidos os seguintes objeti
 * **O1**: Relacionar **competências** de um **perfil** de **colaboradores** associados à um **contrato**;
 * **O2**: Apoiar o modelo de Gestão do Conhecimento durante a fase de Auditoria.
 
-## Visão geral da Plataforma
+## Visão geral da Aplicação
+
+Na figura a seguir, os modulos da aplicação estão todos representados.
+![](resources/app-mindmap.png)
