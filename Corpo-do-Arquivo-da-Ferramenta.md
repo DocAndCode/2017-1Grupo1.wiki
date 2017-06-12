@@ -32,21 +32,9 @@
 * **Link**: `<File_Link_On_Commit>`
 * .....
 
-```
-Diff
-```
-
 ##### ...
-
-```
-Diff
-```
 
 ##### `<File_name_n>`
 
 * **Link**: `<File_Link_On_Commit>`
 * .....
-
-```
-Diff
-```
