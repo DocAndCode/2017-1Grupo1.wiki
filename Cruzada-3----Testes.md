@@ -34,5 +34,202 @@ Como podemos analisar da imagem acima, a aplicação é composta por 6(seis) gra
 * Manter Competências
 * Manter Documentos
 * Manter Colaboradores
-* Realizar login
+* Realizar Login
+
+## Funcionalidade selecionada
+
+Para o desenvolvimento do plano de teste, foi selecionado o módulo de *Contratos*.
+
+### Descrição da entidade selecionada
+Esta página visa descrever a entidade contrato no contexto do [modelo](modelo) da arquitetura do sistema.
+
+# Descrição
+
+Acordo formal entre o Ministério e terceiros, nas quais formalizam competências e perfis.
+
+No código-fonte do projeto, contrato é descrito na classe [Contract](../blob/master/src/main/java/br/unb/itrac/model/Contract.java).
+
+# Atributos
+
+## Identificador Único
+
+* **Descrição**: Valor incremental que identifica a entidade no sistema
+* **Nome no Código-Fonte**: `id`
+* **Tipo**: Número inteiro positivo
+* **Regras de Negócio**:
+	1. Deve ser um campo inalterável;
+	1. Deve partir do valor 1, para a primeira entidade criada;
+	1. Para cada entidade seguinte, o valor associado deve ser o valor da entidade anterior acrescido em 1.
+
+## Nome
+
+* **Descrição**: O nome do contrato
+* **Nome no Código-Fonte**: `name`
+* **Tipo**: Texto
+* **Regras de Negócio**:
+	1. Deve ser um campo obrigatório;
+	1. Pode conter qualquer tipo de caractere;
+	1. Espaços contínuos devem ser convertidos para um espaço simples;
+		* **Exemplo Válido**
+		```
+		Entrada: Contrato    de logística de TI
+		Tratamento: Contrato de logística de TI
+		```
+	1. Devem ser desconsiderados espaços após o último caractere diferente de espaço;
+		* **Exemplo Válido**
+		```
+		Entrada: Contrato de logística de TI      << FIM
+		Tratamento: Contrato de logística de TI<< FIM
+		```
+	1. Devem ser desconsiderados espaços antes do primeiro caractere diferente de espaço;
+		* **Exemplo Válido**
+		```
+		Entrada: Começo >>    Contrato de logística de TI
+		Tratamento: Começo >>Contrato de logística de TI
+		```
+	1. Deve possuir tamanho mínimo de 3 caracteres, desconsiderando espaços;
+		* **Exemplo Válido**
+		```
+		CLTI
+		```
+		* **Exemplo Inválido**
+		```
+		TI
+		```
+		* **Exemplo Inválido**
+		```
+		T I
+		```
+	1. Deve possuir tamanho máximo de 200 caracteres.
+
+## Descrição
+
+* **Descrição**: Resumo acerca do contrato
+* **Nome no Código-Fonte**: `description`
+* **Tipo**: Texto
+* **Regras de Negócio**:
+	1. Deve ser um campo opcional;
+	1. Pode conter qualquer tipo de caractere;
+	1. Espaços contínuos devem ser convertidos para um espaço simples;
+		* **Exemplo Válido**
+		```
+		Entrada: Contrato    de logística de TI
+		Tratamento: Contrato de logística de TI
+		```
+	1. Devem ser desconsiderados espaços após o último caractere diferente de espaço;
+		* **Exemplo Válido**
+		```
+		Entrada: Contrato de logística de TI      << FIM
+		Tratamento: Contrato de logística de TI<< FIM
+		```
+	1. Devem ser desconsiderados espaços antes do primeiro caractere diferente de espaço;
+		* **Exemplo Válido**
+		```
+		Entrada: Começo >>    Contrato de logística de TI
+		Tratamento: Começo >>Contrato de logística de TI
+		```
+	1. Deve possuir tamanho mínimo de 3 caracteres, desconsiderando espaços;
+		* **Exemplo Válido**
+		```
+		CLTI
+		```
+		* **Exemplo Inválido**
+		```
+		TI
+		```
+		* **Exemplo Inválido**
+		```
+		T I
+		```
+	1. Deve possuir tamanho máximo de 250 caracteres.
+
+## Nome do Supervisor
+
+* **Descrição**: Nome do responsável pelas informações fornecidas acerca do contrato
+* **Nome no Código-Fonte**: `supervisorName`
+* **Tipo**: Texto
+* **Regras de Negócio**:
+	1. Deve ser um campo obrigatório;
+	1. Deve conter apenas caracteres alfabéticos e espaço;
+		* **Exemplo Válido**
+		```
+		Dom Pedro I
+		```
+		* **Exemplo Inválido**
+		```
+		Dom Pedro 1º
+		```
+		* **Exemplo Inválido**
+		```
+		Neymar Jr.
+		```
+	1. Espaços contínuos devem ser convertidos para um espaço simples;
+		* **Exemplo Válido**
+		```
+		Entrada: Ana    Beatriz
+		Tratamento: Ana Beatriz
+		```
+	1. Devem ser desconsiderados espaços após o último caractere alfabético;
+		* **Exemplo Válido**
+		```
+		Entrada: Ana Beatriz      << FIM
+		Tratamento: Ana Beatriz<< FIM
+		```
+	1. Devem ser desconsiderados espaços antes do primeiro caractere alfabético;
+		* **Exemplo Válido**
+		```
+		Entrada: Começo >>    José Aldo
+		Tratamento: Começo >>José Aldo
+		```
+	1. Deve possuir tamanho mínimo de 3 caracteres alfabéticos;
+		* **Exemplo Válido**
+		```
+		Ana
+		```
+		* **Exemplo Inválido**
+		```
+		Gê
+		```
+		* **Exemplo Inválido**
+		```
+		A a
+		```
+	1. Deve possuir tamanho máximo de 100 caracteres.
+
+## Competências
+
+* **Descrição**: Lista de competências exclusivas do contrato
+* **Nome no Código-Fonte**: `competencies`
+* **Tipo**: Lista de [Competências](#competência)
+* **Regras de Negócio**:
+	1. Deve ser um campo opcional;
+	1. Deve ser inicializado vazio.
+
+## Perfis
+
+* **Descrição**: Lista de perfis exclusivas do contrato
+* **Nome no Código-Fonte**: `profiles`
+* **Tipo**: Lista de [Perfis](#perfil)
+* **Regras de Negócio**:
+	1. Deve ser um campo opcional;
+	1. Deve ser inicializado vazio;
+
+## Documentos
+
+* **Descrição**: Lista de arquivos do contrato
+* **Nome no Código-Fonte**: `documents`
+* **Tipo**: Lista de [Documentos](#documento)
+* **Regras de Negócio**:
+	1. Deve ser um campo opcional;
+	1. Deve ser inicializado vazio;
+	1. Deve armazenar arquivos apenas no formato PDF.
+
+# Regras de Negócio
+
+1. Entidade só pode ser removida se atributos Perfis e Competências forem nulos;
+1. Entidade, ao ser removida, deve remover todos os documentos associados, se existirem;
+1. Entidade só pode ser criada pelo grupo de usuários [gestor](usuários#gestor);
+1. Entidade só pode ser alterada pelo grupo de usuários [gestor](usuários#gestor);
+1. Entidade pode ser visualizada por qualquer grupo de usuários diferente de [visitante](usuários#visitante).
+
 
