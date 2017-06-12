@@ -48,7 +48,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 
 #### Atributos
 
-##### Identificador Único
+#### Identificador Único
 
 * **Descrição**: Valor incremental que identifica a entidade no sistema
 * **Nome no Código-Fonte**: `id`
@@ -58,7 +58,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 	1. Deve partir do valor 1, para a primeira entidade criada;
 	1. Para cada entidade seguinte, o valor associado deve ser o valor da entidade anterior acrescido em 1.
 
-##### Nome
+#### Nome
 
 * **Descrição**: O nome do contrato
 * **Nome no Código-Fonte**: `name`
@@ -99,7 +99,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 		```
 	1. Deve possuir tamanho máximo de 200 caracteres.
 
-##### Descrição
+#### Descrição
 
 * **Descrição**: Resumo acerca do contrato
 * **Nome no Código-Fonte**: `description`
@@ -140,7 +140,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 		```
 	1. Deve possuir tamanho máximo de 250 caracteres.
 
-##### Nome do Supervisor
+#### Nome do Supervisor
 
 * **Descrição**: Nome do responsável pelas informações fornecidas acerca do contrato
 * **Nome no Código-Fonte**: `supervisorName`
@@ -193,7 +193,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 		```
 	1. Deve possuir tamanho máximo de 100 caracteres.
 
-##### Competências
+#### Competências
 
 * **Descrição**: Lista de competências exclusivas do contrato
 * **Nome no Código-Fonte**: `competencies`
@@ -202,7 +202,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 	1. Deve ser um campo opcional;
 	1. Deve ser inicializado vazio.
 
-##### Perfis
+#### Perfis
 
 * **Descrição**: Lista de perfis exclusivas do contrato
 * **Nome no Código-Fonte**: `profiles`
@@ -211,7 +211,7 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 	1. Deve ser um campo opcional;
 	1. Deve ser inicializado vazio;
 
-##### Documentos
+#### Documentos
 
 * **Descrição**: Lista de arquivos do contrato
 * **Nome no Código-Fonte**: `documents`
