@@ -229,4 +229,34 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 1. Entidade só pode ser alterada pelo grupo de usuários gestor;
 1. Entidade pode ser visualizada por qualquer grupo de usuários diferente de visitante.
 
-## Estratégias de Teste
+# A estratégia de testes
+
+## Objetivos
+
+- Encontrar defeitos na aplicação
+- Avaliar e garantir qualidade de software
+- Garantir continuidade de conformidade
+
+## Os níveis
+
+- Teste unitário
+   - Localização de defeitos
+   - Garantir qualidade de software
+- Teste de aceitação
+   - Avaliar qualidade e garantir conformidade
+
+## Técnicas
+
+Para cumprir os níveis de testes propostos será necessário utilizar testes caixa-preta e testes caixa-branca.
+
+Também será utilizada a técnica de _análise do valor limite_ para conferir a validação dos campos obrigatórios.
+
+## Ambientes de testes
+
+Como o projeto é feito em Java, pretende-se utilizar o Junit para testes unitários e o [Selenium](http://www.seleniumhq.org/projects/webdriver/) para testes de integração.
+
+## Acompanhamento
+
+Para ver o quanto foi testado as funcionalidades, irá ser utilizado o [eclemma](http://www.eclemma.org/) para analisar cobertura dos testes.
+
+## Roteiro
