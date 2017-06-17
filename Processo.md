@@ -142,7 +142,7 @@ O processo planejar pode ser integrado à fase de elaboração do RUP, à ativid
 	1. Os artefatos evoluíram de acordo com o projeto?
 	1. Os artefatos estão devidamente atualizados?
 	1. Os artefatos estão acessíveis e compartilháveis?
-* **Responsável**: [Equipe](#72-equipe)
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
 * **Pré-Condições**: Foram aprovadas as responsabilidades da fase/iteração atual
 * **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Metas de Qualidade do Projeto](#82-metas-do-projeto), [Metas de Qualidade da Iteração](#83-metas-da-itera%C3%A7%C3%A3o), [Quadro de Responsabilidades](#84-quadro-de-responsabilidades), insumos de outros processos do projeto corrente
 * **Artefatos de Saída**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Metas de Qualidade do Projeto](#82-metas-do-projeto), [Metas de Qualidade da Iteração](#83-metas-da-itera%C3%A7%C3%A3o), [Quadro de Responsabilidades](QR), insumos de outros processos do projeto corrente
@@ -153,37 +153,158 @@ O processo planejar pode ser integrado à fase de elaboração do RUP, à ativid
 
 O processo preparar pode ser integrado à fase de elaboração do RUP, à atividade metodológica de planejamento do XP, ou em qualquer contexto que antecede o desenvolvimento de _software_ em um projeto. A [Figura 3](imagens/doccode_preparar.png) descreve o processo Preparar, contemplado pelas seguintes atividades:
 
-1. [Definir Ambiente do Projeto](#): O [gerente de qualidade](#71-gerente-de-qualidade) define os itens de configuração do projeto na _baseline_ atual;
-1. [Aprovar Ambiente do Projeto](#): A [equipe](#72-equipe) realiza ajustes dos itens de configuração para adequar aos interesses da [equipe](#72-equipe) e aprova os mesmos;
-1. [Preparar Dojô Doc&Code](#): O [gerente de qualidade](#71-gerente-de-qualidade) prepara e marca o Dojô para ensinar a execução do processo **Doc&Code** à equipe;
-1. [Realizar Dojô Doc&Code](#): A [equipe](#72-equipe) realiza o Dojô para aprender a execução do processo **Doc&code**;
-1. [Manter Ambiente do Projeto](#): A preparação realizada é documentada e mantida de acordo com o processo corrente do projeto pelo [gerente de qualidade](#71-gerente-de-qualidade).
+1. [Definir Ambiente do Projeto](#21-atividade-definir-ambiente-do-projeto): O [gerente de qualidade](#71-gerente-de-qualidade) define os itens de configuração do projeto na _baseline_ atual;
+1. [Aprovar Ambiente do Projeto](#22-atividade-aprovar-ambiente-do-projeto): A [equipe](#72-equipe) realiza ajustes dos itens de configuração para adequar aos interesses da [equipe](#72-equipe) e aprova os mesmos;
+1. [Preparar Dojô Doc&Code](#23-atividade-preparar-doj%C3%B4-doccode): O [gerente de qualidade](#71-gerente-de-qualidade) prepara e marca o Dojô para ensinar a execução do processo **Doc&Code** à equipe;
+1. [Realizar Dojô Doc&Code](#24-atividade-realizar-doj%C3%B4-doccode): A [equipe](#72-equipe) realiza o Dojô para aprender a execução do processo **Doc&code**;
+1. [Manter Ambiente do Projeto](#25-atividade-manter-ambiente-do-projeto): A preparação realizada é documentada e mantida de acordo com o processo corrente do projeto pelo [gerente de qualidade](#71-gerente-de-qualidade).
 
 ![Processo: Preparar](imagens/doccode_preparar.png)
 
-> **Figura 3**: Processo: Preparar
+> **Figura 3**: Processo: Preparar.
 
 ### 2.1 Atividade: Definir Ambiente do Projeto
 
+* **Descrição**: Definir Ambiente do Projeto é uma atividade de Gestão de Configuração de _Software_ onde todos os itens de configuração do projeto são catalogados em seu estado atual em uma _baseline_.
+* **_Checklist_**:
+	1. Quais são os itens de configuração do projeto?
+	1. Quais são os requisitos atuais? Aonde são mantidos?
+	1. Defina os requisitos de desenvolvimento como _issues_.
+	1. Qual é o estado do código-fonte atual? Aonde está sendo mantido?
+	1. Mantenha o estado do código-fonte em um repositório git.
+	1. A _baseline_ atual está acessível e compartilhável?
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
+* **Pré-Condições**: Planejamento foi finalizado **E** é a primeira preparação do projeto
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), insumos de outros processos do projeto corrente
+* **Artefatos de Saída**: [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Pós-Condições**: Iniciar atividades [Aprovar Ambiente do Projeto](#22-atividade-aprovar-ambiente-do-projeto) **E** [Preparar Dojô Doc&Code](#23-atividade-preparar-doj%C3%B4-doccode)
+* **Referências**: [Projeto Modelo - _Baselines_](#PM)
+
 ### 2.2 Atividade: Aprovar Ambiente do Projeto
+
+* **Descrição**: A apresentação da _baseline_ atual do projeto e sua aprovação é uma atividade que deve ser realizada por todos os integrantes do projeto, de forma que o que foi definido estejam presentes no conhecimento coletivo da equipe. Desta forma, esta atividade permite compartilhar o estado atual do projeto à equipe.
+* **_Checklist_**:
+	1. A _baseline_ atual do projeto foi compreendido por todos?
+	1. A _baseline_ atual foi adaptada de forma a garantir o aceite da equipe?
+	1. A _baseline_ atual está acessível e compartilhável?
+* **Responsável**: [Equipe](#72-equipe)
+* **Pré-Condições**: Foi definido o ambiente do projeto
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Pós-Condições**: Iniciar atividade [Realizar Dojô Doc&Code](#24-atividade-realizar-doj%C3%B4-doccode)
+* **Referências**: [Projeto Modelo - _Baselines_](#PM)
 
 ### 2.3 Atividade: Preparar Dojô Doc&Code
 
+* **Descrição**: Sob posse de um repositório com a _baseline_ atual do projeto, é realizado um _fork_ deste repositório para o Dojô Doc&Code. Os preparativos para o encontro são definidos e o próprio encontro marcado.
+* **_Checklist_**:
+	1. Os preparativos para o Dojô foram feitos?
+	1. Foi marcado o Dojô com a equipe?
+	1. Um _fork_ do repositório com a _baseline_ atual do projeto foi realizado e configurado para o contexto do Dojô?
+	1. O Guia do Dojô está acessível e compartilhável?
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
+* **Pré-Condições**: Foi definido o ambiente do projeto
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Guia Dojô de Doc&Code](#86-guia-doj%C3%B4-de-doccode)
+* **Pós-Condições**: Iniciar atividade [Realizar Dojô Doc&Code](#24-atividade-realizar-doj%C3%B4-doccode)
+* **Referências**: [Projeto Modelo - Guia Dojô](#PM)
+
 ### 2.4 Atividade: Realizar Dojô Doc&Code
+
+* **Descrição**: É realizado o encontro Dojô com a equipe do projeto.
+* **_Checklist_**:
+	1. Houve quórum suficiente para o Dojô?
+	1. O Dojô foi bem-sucedido? Isto é, todos os integrantes compreenderam como evoluir o sistema rastreando requisitos e código-fonte?
+* **Responsável**: [Equipe](#72-equipe)
+* **Pré-Condições**: Foi aprovado o ambiente do projeto **E** houve a preparação para o Dojô
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Guia Dojô de Doc&Code](#86-guia-doj%C3%B4-de-doccode)
+* **Artefatos de Saída**: N/A
+* **Pós-Condições**: Iniciar atividade [Manter Ambiente do Projeto](#24-atividade-realizar-doj%C3%B4-doccode)
+* **Referências**: [Projeto Modelo - Guia Dojô](#PM)
 
 ### 2.5 Atividade: Manter Ambiente do Projeto
 
+* **Descrição**: A _baseline_ é atualizada de acordo com a evolução do projeto.
+* **_Checklist_**:
+	1. A _baseline_ foi devidamente documentada?
+	1. A _baseline_ atual foi devidamente organizada?
+	1. As _baselines_ estão acessíveis e compartilháveis?
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
+* **Pré-Condições**: Foi realizado o Dojô **OU** Houve término do planejamento e não é a primeira preparação do projeto
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Pós-Condições**: Finalizar processo de preparação
+* **Referências**: [Projeto Modelo - _Baselines_](#PM)
+
 ## 3. Processo: Manter Requisitos
+
+O processo manter requisitos pode ser integrado às fases de construção e transição do RUP, à atividade metodológica de codificação do XP, ou em qualquer contexto que contempla o desenvolvimento de _software_ em um projeto. A [Figura 4](imagens/doccode_manter_requisitos.png) descreve o processo Manter Requisitos, contemplado pelas seguintes atividades:
+
+1. [Gerenciar Mudanças de Requisitos](#): O [gerente de qualidade](#71-gerente-de-qualidade) realiza inspeções diárias nos estados dos requisitos e propõe melhorias/correções de acordo com os resultados da inspeção;
+1. [Atualizar Estados dos Requisitos](#): A [equipe](#72-equipe) atualiza os requisitos diariamente, de acordo com o desenvolvimento;
+
+![Processo: Manter Requisitos](imagens/doccode_manter_requisitos.png)
+
+> **Figura 4**: Processo: Manter Requisitos.
 
 ### 3.1 Atividade: Gerenciar Mudanças de Requisitos
 
+* **Descrição**: O principal objetivo desta atividade é garantir que a atualização dos requisitos ocorra conforme planejado. É uma atividade que provoca correções que devem ser realizadas de imediato pela equipe.
+* **_Checklist_**:
+	1. As atualizações estão ocorrendo conforme esperado? Se não, proponha correções imediatas.
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
+* **Pré-Condições**: Houve início do desenvolvimento da fase/iteração
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Requisitos](#87-requisitos)
+* **Pós-Condições**: Finalizar processo de manter requisitos
+* **Referências**: [Projeto Modelo - Requisitos](#PM)
+
 ### 3.2 Atividade: Atualizar Estados dos Requisitos
+
+* **Descrição**: Esta atividade é realizada toda vez que ocorre uma atualização do estado de um requisito durante o desenvolvimento na fase/iteração atual.
+* **_Checklist_**:
+	1. Houve mudança de estado de requisitos? Se sim, atualize os requisitos.
+* **Responsável**: [Equipe](#72-equipe)
+* **Pré-Condições**: Houve início do desenvolvimento da fase/iteração **E** Há requisitos em desenvolvimento **OU** Ainda há requisitos para serem finalizados
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Requisitos](#87-requisitos)
+* **Pós-Condições**: Finalizar processo de manter requisitos
+* **Referências**: [Projeto Modelo - Requisitos](#PM)
 
 ## 4. Processo: Manter Código-Fonte
 
+O processo manter código-fonte pode ser integrado às fases de construção e transição do RUP, à atividade metodológica de codificação do XP, ou em qualquer contexto que contempla o desenvolvimento de _software_ em um projeto. A [Figura 5](imagens/doccode_manter_codigo_fonte.png) descreve o processo Manter Código-Fonte, contemplado pelas seguintes atividades:
+
+1. [Gerenciar Mudanças de Código-Fonte](#): O [gerente de qualidade](#71-gerente-de-qualidade) realiza inspeções diárias nos estados dos _commits_ e propõe melhorias/correções de acordo com os resultados da inspeção;
+1. [_Commitar_ com Referências aos Requisitos](#): A [equipe](#72-equipe) realiza _commits_ diariamente;
+
+![Processo: Manter Código-Fonte](imagens/doccode_manter_codigo_fonte.png)
+
+> **Figura 5**: Processo: Manter Código-Fonte.
+
 ### 4.1 Atividade: Gerenciar Mudanças de Código-Fonte
 
+* **Descrição**: O principal objetivo desta atividade é garantir que a atualização do código-fonte ocorra conforme planejado. É uma atividade que provoca correções que devem ser realizadas de imediato pela equipe.
+* **_Checklist_**:
+	1. As atualizações estão ocorrendo conforme esperado? Se não, proponha correções imediatas.
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
+* **Pré-Condições**: Houve início do desenvolvimento da fase/iteração
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Código-Fonte](#88-c%C3%B3digo-fonte)
+* **Pós-Condições**: Finalizar processo de manter código-fonte
+* **Referências**: [Projeto Modelo - Código-Fonte](#PM)
+
 ### 4.2 Atividade: _Commitar_ com Referências aos Requisitos
+
+* **Descrição**: Esta atividade é realizada toda vez que ocorre uma atualização do estado do código-fonte durante o desenvolvimento na fase/iteração atual.
+* **_Checklist_**:
+	1. Houve mudança de estado do código-fonte? Se sim, atualize com um _commit_.
+* **Responsável**: [Equipe](#72-equipe)
+* **Pré-Condições**: Houve início do desenvolvimento da fase/iteração **E** Há requisitos em desenvolvimento **OU** Ainda há requisitos para serem finalizados
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Requisitos](#87-requisitos)
+* **Pós-Condições**: Finalizar processo de manter código-fonte
+* **Referências**: [Projeto Modelo - Requisitos](#PM)
 
 ## 5. Processo: Rastrear
 
