@@ -49,16 +49,16 @@ A [Figura 1](imagens/doccode_macro.png) descreve o macro-processo Doc&Code, cont
 
 ## 1. Processo: Planejar
 
-O processo planejar pode ser integrado à fase de elaboração do RUP, à atividade metodológica de Planejamento do XP, ou em qualquer contexto que antecede o desenvolvimento de _software_ em um projeto. A [Figura 2](imagens/doccode_planejar) descreve o processo Planejar, contemplado pelas seguintes atividades:
+O processo planejar pode ser integrado à fase de elaboração do RUP, à atividade metodológica de planejamento do XP, ou em qualquer contexto que antecede o desenvolvimento de _software_ em um projeto. A [Figura 2](imagens/doccode_planejar.png) descreve o processo Planejar, contemplado pelas seguintes atividades:
 
 1. [Definir Gerência de Qualidade](#11-atividade-definir-ger%C3%AAncia-de-qualidade): O [gerente de qualidade](#71-gerente-de-qualidade) estabelece diretrizes/processos/etapas de modo a garantir a qualidade do projeto em relação à requisitos e código-fonte;
-1. [Aprovar Gerência de Qualidade](#12-atividade-aprovar-ger%C3%AAncia-de-qualidade): A [equipe](72-equipe) realiza ajustes das diretrizes/processos/etapas para adequar aos interesses da [equipe](72-equipe) e aprova os mesmos;
-1. [Definir Metas de Qualidade do Projeto](#13-atividade-definir-metas-de-qualidade-do-projeto): A [equipe](72-equipe) estabelece metas de qualidade do projeto em relação à requisitos e código-fonte. Tais metas servirão como limites mínimos para cada fase/iteração e/ou como requisitos essenciais para a entrega do produto final;
-1. [Definir Metas de Qualidade da Iteração](#14-atividade-definir-metas-de-qualidade-da-itera%C3%A7%C3%A3o): A [equipe](72-equipe) estabelece metas de qualidade específicas da fase/iteração do projeto. Tais metas servirão como requisitos essenciais de validação da evolução do produto durante a fase/iteração atual;
-1. [Definir Responsabilidades](#15-atividade-definir-responsabilidades): A [equipe](72-equipe) estabelece vínculo ao papel do Gerente de Qualidade à um ou mais integrantes, de modo a garantir a execução e manutenção do processo **Doc&Code** durante a fase/iteração atual;
+1. [Aprovar Gerência de Qualidade](#12-atividade-aprovar-ger%C3%AAncia-de-qualidade): A [equipe](#72-equipe) realiza ajustes das diretrizes/processos/etapas para adequar aos interesses da [equipe](#72-equipe) e aprova os mesmos;
+1. [Definir Metas de Qualidade do Projeto](#13-atividade-definir-metas-de-qualidade-do-projeto): A [equipe](#72-equipe) estabelece metas de qualidade do projeto em relação à requisitos e código-fonte. Tais metas servirão como limites mínimos para cada fase/iteração e/ou como requisitos essenciais para a entrega do produto final;
+1. [Definir Metas de Qualidade da Iteração](#14-atividade-definir-metas-de-qualidade-da-itera%C3%A7%C3%A3o): A [equipe](#72-equipe) estabelece metas de qualidade específicas da fase/iteração do projeto. Tais metas servirão como requisitos essenciais de validação da evolução do produto durante a fase/iteração atual;
+1. [Definir Responsabilidades](#15-atividade-definir-responsabilidades): A [equipe](#72-equipe) estabelece vínculo ao papel do Gerente de Qualidade à um ou mais integrantes, de modo a garantir a execução e manutenção do processo **Doc&Code** durante a fase/iteração atual;
 1. [Manter Planejamento](#16-atividade-manter-planejamento): O planejamento realizado é documentado e mantido de acordo com o processo corrente do projeto pelo [gerente de qualidade](#71-gerente-de-qualidade).
 
-![Processo: Planejar](imagens/doccode_macro.png)
+![Processo: Planejar](imagens/doccode_planejar.png)
 
 > **Figura 2**: Processo: Planejar.
 
@@ -87,7 +87,7 @@ O processo planejar pode ser integrado à fase de elaboração do RUP, à ativid
 	1. O guia foi compreendido por todos?
 	1. O guia foi adaptado de forma a garantir o aceite da equipe?
 	1. O guia está acessível e compartilhável?
-* **Responsável**: [Equipe](72-equipe)
+* **Responsável**: [Equipe](#72-equipe)
 * **Pré-Condições**: Foi definida a gerência de qualidade do projeto
 * **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade)
 * **Artefatos de Saída**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade)
@@ -101,7 +101,7 @@ O processo planejar pode ser integrado à fase de elaboração do RUP, à ativid
 	1. Quais são as metas de qualidade do projeto?
 	1. Quais são as metas de conformidade entre requisitos e código-fonte do projeto?
 	1. As metas estão acessíveis e compartilháveis?
-* **Responsável**: [Equipe](72-equipe)
+* **Responsável**: [Equipe](#72-equipe)
 * **Pré-Condições**: Foi aprovada a gerência de qualidade do projeto
 * **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade)
 * **Artefatos de Saída**: [Metas de Qualidade do Projeto](#82-metas-do-projeto)
@@ -115,7 +115,7 @@ O processo planejar pode ser integrado à fase de elaboração do RUP, à ativid
 	1. Quais são as metas de qualidade da iteração?
 	1. Quais são as metas de conformidade entre requisitos e código-fonte da iteração?
 	1. As metas estão acessíveis e compartilháveis?
-* **Responsável**: [Equipe](72-equipe)
+* **Responsável**: [Equipe](#72-equipe)
 * **Pré-Condições**: Foram aprovadas as metas de qualidade do projeto **OU** Houve início do projeto e não é o primeiro planejamento do projeto
 * **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Metas de Qualidade do Projeto](#82-metas-do-projeto)
 * **Artefatos de Saída**: [Metas de Qualidade da Iteração](#83-metas-da-itera%C3%A7%C3%A3o)
@@ -128,7 +128,7 @@ O processo planejar pode ser integrado à fase de elaboração do RUP, à ativid
 * **_Checklist_**:
 	1. Quem é ou quem são os responsáveis pela gerência de qualidade durante a fase/iteração atual?
 	1. As responsabilidades estão acessíveis e compartilháveis?
-* **Responsável**: [Equipe](72-equipe)
+* **Responsável**: [Equipe](#72-equipe)
 * **Pré-Condições**: Foram aprovadas as metas de qualidade da iteração
 * **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Metas de Qualidade do Projeto](#82-metas-do-projeto), [Metas de Qualidade da Iteração](#83-metas-da-itera%C3%A7%C3%A3o)
 * **Artefatos de Saída**: [Quadro de Responsabilidades](#84-quadro-de-responsabilidades)
@@ -142,7 +142,7 @@ O processo planejar pode ser integrado à fase de elaboração do RUP, à ativid
 	1. Os artefatos evoluíram de acordo com o projeto?
 	1. Os artefatos estão devidamente atualizados?
 	1. Os artefatos estão acessíveis e compartilháveis?
-* **Responsável**: [Equipe](72-equipe)
+* **Responsável**: [Equipe](#72-equipe)
 * **Pré-Condições**: Foram aprovadas as responsabilidades da fase/iteração atual
 * **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Metas de Qualidade do Projeto](#82-metas-do-projeto), [Metas de Qualidade da Iteração](#83-metas-da-itera%C3%A7%C3%A3o), [Quadro de Responsabilidades](#84-quadro-de-responsabilidades), insumos de outros processos do projeto corrente
 * **Artefatos de Saída**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Metas de Qualidade do Projeto](#82-metas-do-projeto), [Metas de Qualidade da Iteração](#83-metas-da-itera%C3%A7%C3%A3o), [Quadro de Responsabilidades](QR), insumos de outros processos do projeto corrente
@@ -150,6 +150,18 @@ O processo planejar pode ser integrado à fase de elaboração do RUP, à ativid
 * **Referências**: [Projeto Modelo - Planejar](#PM)
 
 ## 2. Processo: Preparar
+
+O processo preparar pode ser integrado à fase de elaboração do RUP, à atividade metodológica de planejamento do XP, ou em qualquer contexto que antecede o desenvolvimento de _software_ em um projeto. A [Figura 3](imagens/doccode_preparar.png) descreve o processo Preparar, contemplado pelas seguintes atividades:
+
+1. [Definir Ambiente do Projeto](#): O [gerente de qualidade](#71-gerente-de-qualidade) define os itens de configuração do projeto na _baseline_ atual;
+1. [Aprovar Ambiente do Projeto](#): A [equipe](#72-equipe) realiza ajustes dos itens de configuração para adequar aos interesses da [equipe](#72-equipe) e aprova os mesmos;
+1. [Preparar Dojô Doc&Code](#): O [gerente de qualidade](#71-gerente-de-qualidade) prepara e marca o Dojô para ensinar a execução do processo **Doc&Code** à equipe;
+1. [Realizar Dojô Doc&Code](#): A [equipe](#72-equipe) realiza o Dojô para aprender a execução do processo **Doc&code**;
+1. [Manter Ambiente do Projeto](#): A preparação realizada é documentada e mantida de acordo com o processo corrente do projeto pelo [gerente de qualidade](#71-gerente-de-qualidade).
+
+![Processo: Preparar](imagens/doccode_preparar.png)
+
+> **Figura 3**: Processo: Preparar
 
 ### 2.1 Atividade: Definir Ambiente do Projeto
 
