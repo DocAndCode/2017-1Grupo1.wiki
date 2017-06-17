@@ -1,6 +1,7 @@
 # Projeto
 
 * [1ª Entrega - Doc&Code](Sumário---Primeira-Entrega)
+* [2ª Entrega - Doc&Code](Sumário---Segunda-Entrega)
 
 # Tarefas
 
