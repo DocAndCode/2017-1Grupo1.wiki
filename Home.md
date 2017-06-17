@@ -19,12 +19,12 @@
 ### 1ª Entrega
 
 * [Wiki](https://github.com/fga-verival/2017-1Grupo1/wiki/Sumário---Primeira-Entrega)
-* [Apresentação](/project/doccode_aps_1.pdf)
+* [Apresentação](https://github.com/fga-verival/2017-1Grupo1/blob/master/project/doccode_aps_1.pdf)
 
 ### 2ª Entrega
 
-* [Wiki]((https://github.com/fga-verival/2017-1Grupo1/wiki/Sumário---Segunda-Entrega)
-* [Apresentação](/project/doccode_aps_2.pdf)
+* [Wiki](https://github.com/fga-verival/2017-1Grupo1/wiki/Sumário---Segunda-Entrega)
+* [Apresentação](https://github.com/fga-verival/2017-1Grupo1/blob/master/project/doccode_aps_2.pdf)
 
 ## Tarefas
 
