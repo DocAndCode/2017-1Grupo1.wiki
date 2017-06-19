@@ -240,8 +240,8 @@ O processo preparar pode ser integrado à fase de elaboração do RUP, à ativid
 
 O processo manter requisitos pode ser integrado às fases de construção e transição do RUP, à atividade metodológica de codificação do XP, ou em qualquer contexto que contempla o desenvolvimento de _software_ em um projeto. A [Figura 4](imagens/doccode_manter_requisitos.png) descreve o processo Manter Requisitos, contemplado pelas seguintes atividades:
 
-1. [Gerenciar Mudanças de Requisitos](#): O [gerente de qualidade](#71-gerente-de-qualidade) realiza inspeções diárias nos estados dos requisitos e propõe melhorias/correções de acordo com os resultados da inspeção;
-1. [Atualizar Estados dos Requisitos](#): A [equipe](#72-equipe) atualiza os requisitos diariamente, de acordo com o desenvolvimento;
+1. [Gerenciar Mudanças de Requisitos](#31-atividade-gerenciar-mudan%C3%A7as-de-requisitos): O [gerente de qualidade](#71-gerente-de-qualidade) realiza inspeções diárias nos estados dos requisitos e propõe melhorias/correções de acordo com os resultados da inspeção;
+1. [Atualizar Estados dos Requisitos](#32-atividade-atualizar-estados-dos-requisitos): A [equipe](#72-equipe) atualiza os requisitos diariamente, de acordo com o desenvolvimento;
 
 ![Processo: Manter Requisitos](imagens/doccode_manter_requisitos.png)
 
@@ -275,8 +275,8 @@ O processo manter requisitos pode ser integrado às fases de construção e tran
 
 O processo manter código-fonte pode ser integrado às fases de construção e transição do RUP, à atividade metodológica de codificação do XP, ou em qualquer contexto que contempla o desenvolvimento de _software_ em um projeto. A [Figura 5](imagens/doccode_manter_codigo_fonte.png) descreve o processo Manter Código-Fonte, contemplado pelas seguintes atividades:
 
-1. [Gerenciar Mudanças de Código-Fonte](#): O [gerente de qualidade](#71-gerente-de-qualidade) realiza inspeções diárias nos estados dos _commits_ e propõe melhorias/correções de acordo com os resultados da inspeção;
-1. [_Commitar_ com Referências aos Requisitos](#): A [equipe](#72-equipe) realiza _commits_ diariamente;
+1. [Gerenciar Mudanças de Código-Fonte](#41-atividade-gerenciar-mudan%C3%A7as-de-c%C3%B3digo-fonte): O [gerente de qualidade](#71-gerente-de-qualidade) realiza inspeções diárias nos estados dos _commits_ e propõe melhorias/correções de acordo com os resultados da inspeção;
+1. [_Commitar_ com Referências aos Requisitos](#42-atividade-commitar-com-refer%C3%AAncias-aos-requisitos): A [equipe](#72-equipe) realiza _commits_ diariamente;
 
 ![Processo: Manter Código-Fonte](imagens/doccode_manter_codigo_fonte.png)
 
@@ -308,7 +308,26 @@ O processo manter código-fonte pode ser integrado às fases de construção e t
 
 ## 5. Processo: Rastrear
 
+O processo manter rastrear deve ser integrado ao fim de cada iteração de desenvolvimento de _software_ em um projeto. A [Figura 6](imagens/doccode_rastrear.png) descreve o processo Rastrear, contemplado pelas seguintes atividades:
+
+1. [Gerenciar Mudanças de Código-Fonte](#): O [gerente de qualidade](#71-gerente-de-qualidade) realiza inspeções diárias nos estados dos _commits_ e propõe melhorias/correções de acordo com os resultados da inspeção;
+1. [_Commitar_ com Referências aos Requisitos](#): A [equipe](#72-equipe) realiza _commits_ diariamente;
+
+![Processo: Rastrear](imagens/doccode_rastrear.png)
+
+> **Figura 6**: Processo: Rastrear.
+
 ### 5.1 Atividade: Preparar Requisitos
+
+* **Descrição**: Esta atividade é realizada toda vez que ocorre uma atualização do estado do código-fonte durante o desenvolvimento na fase/iteração atual.
+* **_Checklist_**:
+	1. Houve mudança de estado do código-fonte? Se sim, atualize com um _commit_.
+* **Responsável**: [Equipe](#72-equipe)
+* **Pré-Condições**: Houve início do desenvolvimento da fase/iteração **E** Há requisitos em desenvolvimento **OU** Ainda há requisitos para serem finalizados
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Requisitos](#87-requisitos)
+* **Pós-Condições**: Finalizar processo de manter código-fonte
+* **Referências**: [Projeto Modelo - Requisitos](#PM)
 
 ### 5.2 Atividade: Preparar Código-Fonte
 
