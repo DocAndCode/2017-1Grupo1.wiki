@@ -262,3 +262,5 @@ Como o projeto é feito em Java, pretende-se utilizar o Junit para testes unitá
 O roteiro de testes se encontra na seguinte planilha: [roteiro de teste](https://docs.google.com/spreadsheets/d/1u8YqWrCz_MkRz0Fa_uWM1P7EY1Q6ViInGOM3TB8RHp8/edit?usp=sharing)
 
 ## Resultados
+
+![Build](imagens/integration-build.png)
