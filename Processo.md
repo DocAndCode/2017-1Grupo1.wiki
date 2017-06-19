@@ -308,10 +308,12 @@ O processo manter código-fonte pode ser integrado às fases de construção e t
 
 ## 5. Processo: Rastrear
 
-O processo manter rastrear deve ser integrado ao fim de cada iteração de desenvolvimento de _software_ em um projeto. A [Figura 6](imagens/doccode_rastrear.png) descreve o processo Rastrear, contemplado pelas seguintes atividades:
+O processo rastrear deve ser integrado ao fim de cada iteração de desenvolvimento de _software_ em um projeto. A [Figura 6](imagens/doccode_rastrear.png) descreve o processo Rastrear, contemplado pelas seguintes atividades:
 
-1. [Gerenciar Mudanças de Código-Fonte](#): O [gerente de qualidade](#71-gerente-de-qualidade) realiza inspeções diárias nos estados dos _commits_ e propõe melhorias/correções de acordo com os resultados da inspeção;
-1. [_Commitar_ com Referências aos Requisitos](#): A [equipe](#72-equipe) realiza _commits_ diariamente;
+1. [Preparar Requisitos](#51-atividade-preparar-requisitos): O [gerente de qualidade](#71-gerente-de-qualidade) organiza os requisitos para o uso da ferramenta de rastreio;
+1. [Preparar Código-Fonte](#52-atividade-preparar-c%C3%B3digo-fonte): O [gerente de qualidade](#71-gerente-de-qualidade) organiza o código-fonte para o uso da ferramenta de rastreio;
+1. [Utilizar Ferramenta de Rastreio](#53-atividade-utilizar-ferramenta-de-rastreio): O [gerente de qualidade](#71-gerente-de-qualidade) utiliza a ferramenta de ra#89-evolu%C3%A7%C3%A3o-de-requisitoseio, gerando documentos com a evolução dos requisitos;
+1. [Atualizar Documentos](#54-atividade-atualizar-documentos): O [gerente de qualidade](#71-gerente-de-qualidade) atualiza os documentos de requisitos com informações relevantes.
 
 ![Processo: Rastrear](imagens/doccode_rastrear.png)
 
@@ -319,23 +321,71 @@ O processo manter rastrear deve ser integrado ao fim de cada iteração de desen
 
 ### 5.1 Atividade: Preparar Requisitos
 
-* **Descrição**: Esta atividade é realizada toda vez que ocorre uma atualização do estado do código-fonte durante o desenvolvimento na fase/iteração atual.
+* **Descrição**: Objetiva corrigir falhas nos requisitos antes do uso da ferramenta.
 * **_Checklist_**:
-	1. Houve mudança de estado do código-fonte? Se sim, atualize com um _commit_.
-* **Responsável**: [Equipe](#72-equipe)
-* **Pré-Condições**: Houve início do desenvolvimento da fase/iteração **E** Há requisitos em desenvolvimento **OU** Ainda há requisitos para serem finalizados
+	1. Os requisitos estão devidamente escritos?
+	1. Os requisitos estão organizados no ambiente correto?
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
+* **Pré-Condições**: Houve término do desenvolvimento da iteração
 * **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
 * **Artefatos de Saída**: [Requisitos](#87-requisitos)
-* **Pós-Condições**: Finalizar processo de manter código-fonte
+* **Pós-Condições**: Iniciar atividade [Preparar Código-Fonte](#52-atividade-preparar-c%C3%B3digo-fonte)
 * **Referências**: [Projeto Modelo - Requisitos](#PM)
 
 ### 5.2 Atividade: Preparar Código-Fonte
 
+* **Descrição**: Objetiva corrigir falhas nos _commits_ e no código-fonte antes do uso da ferramenta.
+* **_Checklist_**:
+	1. Os commits referenciam corretamente os requisitos?
+	1. O código-fonte segue os padrões determinados?
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
+* **Pré-Condições**: Os requisitos foram devidamente preparados
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Código-Fonte](#88-c%C3%B3digo-fonte)
+* **Pós-Condições**: Iniciar atividade [Utilizar Ferramenta de Rastreio](#53-atividade-utilizar-ferramenta-de-rastreio)
+* **Referências**: [Projeto Modelo - Código-Fonte](#PM)
+
 ### 5.3 Atividade: Utilizar Ferramenta de Rastreio
+
+* **Descrição**: Através do uso da ferramenta de rastreio, é criado documentos-base com a evolução dos requisitos.
+* **_Checklist_**:
+	1. O repositório do projeto está no ambiente local?
+	1. O repositório de documentação do projeto está no ambiente local?
+	1. Ambos os repositórios estão em um mesmo diretório?
+	1. Foi utilizado a ferramenta no diretório pai dos repositórios?
+	1. Os arquivos gerados estão livre de falhas?
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
+* **Pré-Condições**: O código-fonte foi devidamente preparado
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Evolução dos Requisitos](#89-evolu%C3%A7%C3%A3o-de-requisitos)
+* **Pós-Condições**: Iniciar atividade [Atualizar Documentos](#54-atividade-atualizar-documentos)
+* **Referências**: [Projeto Modelo - Evolução dos Requisitos](#PM)
 
 ### 5.4 Atividade: Atualizar Documentos
 
+* **Descrição**: A evolução dos requisitos, e os próprios requisitos, são atualizados com informações adicionais.
+* **_Checklist_**:
+	1. A evolução dos requisitos está referenciado nos requisitos?
+	1. Todas as informações dos requisitos estão contempladas na evolução dos requisitos?
+* **Responsável**: [Gerente de Qualidade](#71-gerente-de-qualidade)
+* **Pré-Condições**: Foi utilizado a ferramenta de rastreio
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Requisitos](#87-requisitos)
+* **Pós-Condições**: Finalizar processo de rastreio
+* **Referências**: [Projeto Modelo - Requisitos](#PM)
+
 ## 6. Processo: Apresentar
+
+O processo apresentar deve ser integrado ao fim de cada iteração de desenvolvimento de _software_ em um projeto. A [Figura 7](imagens/doccode_apresentar.png) descreve o processo Apresentar, contemplado pelas seguintes atividades:
+
+1. [Organizar Apresentação](#OA): O [gerente de qualidade](#71-gerente-de-qualidade) organiza os requisitos para o uso da ferramenta de rastreio;
+1. [Preparar Apresentação](#PA): O [gerente de qualidade](#71-gerente-de-qualidade) organiza o código-fonte para o uso da ferramenta de rastreio;
+1. [Apresentar Evolução do Projeto](#AEP): O [gerente de qualidade](#71-gerente-de-qualidade) utiliza a ferramenta de rastreio, gerando documentos com a evolução dos requisitos;
+1. [Sumarizar _Feedbacks_](#SF): O [gerente de qualidade](#71-gerente-de-qualidade) atualiza os documentos de requisitos com informações relevantes.
+
+![Processo: Apresentar](imagens/doccode_apresentar.png)
+
+> **Figura 7**: Processo: Apresentar.
 
 ### 6.1 Atividade: Organizar Apresentação
 
