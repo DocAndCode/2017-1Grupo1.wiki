@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Grupo 1
 
 ## Integrantes
