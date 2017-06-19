@@ -235,15 +235,17 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 
 - Encontrar defeitos na aplicação
 - Avaliar e garantir qualidade de software
-- Garantir continuidade de conformidade
+- Garantir consistência das funcionalidades
 
-## Os níveis
+## Níveis
 
 - Teste unitário
    - Localização de defeitos
    - Garantir qualidade de software
 - Teste de aceitação
    - Avaliar qualidade e garantir conformidade
+- Teste de integração(Regressão)
+   - Avaliar consistência do software ao longo do processo de evolução
 
 ## Técnicas
 
@@ -253,10 +255,10 @@ Também será utilizada a técnica de _análise do valor limite_ para conferir a
 
 ## Ambientes de testes
 
-Como o projeto é feito em Java, pretende-se utilizar o Junit para testes unitários e o [Selenium](http://www.seleniumhq.org/projects/webdriver/) para testes de integração.
-
-## Acompanhamento
-
-Para ver o quanto foi testado as funcionalidades, irá ser utilizado o [eclemma](http://www.eclemma.org/) para analisar cobertura dos testes.
+Como o projeto é feito em Java, pretende-se utilizar o Junit para testes unitários e o [Selenium](http://www.seleniumhq.org/projects/webdriver/) para testes de integração. Deve-se rodar em qualquer sistema operacional configurado com as tecnologias do projeto, que são: Maven, jdk 1.7+ e para os testes de automatizados de integração o Firefox 50+.
 
 ## Roteiro
+
+O roteiro de testes se encontra na seguinte planilha: [roteiro de teste](https://docs.google.com/spreadsheets/d/1u8YqWrCz_MkRz0Fa_uWM1P7EY1Q6ViInGOM3TB8RHp8/edit?usp=sharing)
+
+## Resultados
