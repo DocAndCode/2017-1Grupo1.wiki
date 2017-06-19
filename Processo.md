@@ -378,10 +378,10 @@ O processo rastrear deve ser integrado ao fim de cada iteração de desenvolvime
 
 O processo apresentar deve ser integrado ao fim de cada iteração de desenvolvimento de _software_ em um projeto. A [Figura 7](imagens/doccode_apresentar.png) descreve o processo Apresentar, contemplado pelas seguintes atividades:
 
-1. [Organizar Apresentação](#OA): O [gerente de qualidade](#71-gerente-de-qualidade) organiza os requisitos para o uso da ferramenta de rastreio;
-1. [Preparar Apresentação](#PA): O [gerente de qualidade](#71-gerente-de-qualidade) organiza o código-fonte para o uso da ferramenta de rastreio;
-1. [Apresentar Evolução do Projeto](#AEP): O [gerente de qualidade](#71-gerente-de-qualidade) utiliza a ferramenta de rastreio, gerando documentos com a evolução dos requisitos;
-1. [Sumarizar _Feedbacks_](#SF): O [gerente de qualidade](#71-gerente-de-qualidade) atualiza os documentos de requisitos com informações relevantes.
+1. [Organizar Apresentação](#61-atividade-organizar-apresenta%C3%A7%C3%A3o): A [equipe](#72-equipe) define como será apresentado a evolução do projeto;
+1. [Preparar Apresentação](#62-atividade-preparar-apresenta%C3%A7%C3%A3o): A [equipe](#72-equipe) prepara a apresentação de evolução do projeto;
+1. [Apresentar Evolução do Projeto](#63-atividade-apresentar-evolu%C3%A7%C3%A3o-do-projeto): A [equipe](#72-equipe) apresenta a evolução do projeto;
+1. [Sumarizar _Feedbacks_](#64-atividade-sumarizar-feedbacks): A [equipe](#72-equipe) sumariza os _feedbacks_ de acordo com o processo de correções e melhorias do projeto.
 
 ![Processo: Apresentar](imagens/doccode_apresentar.png)
 
@@ -389,38 +389,147 @@ O processo apresentar deve ser integrado ao fim de cada iteração de desenvolvi
 
 ### 6.1 Atividade: Organizar Apresentação
 
+* **Descrição**: A equipe, de acordo com o cronograma do projeto, organiza os papéis de cada integrante na apresentação.
+* **_Checklist_**:
+	1. A data da apresentação foi definida?
+	1. Os contribuidores relacionaram o tempo necessário para apresentar a contribuição?
+	1. As tarefas para a preparação da apresentação foram definidas?
+* **Responsável**: [Equipe](#72-equipe)
+* **Pré-Condições**: O rastreio foi finalizado
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o)
+* **Artefatos de Saída**: Insumos para a preparação da apresentação
+* **Pós-Condições**: Iniciar atividade [Preparar Apresentação](#62-atividade-preparar-apresenta%C3%A7%C3%A3o)
+* **Referências**: [Projeto Modelo - Organização da Apresentação](#PM)
+
 ### 6.2 Atividade: Preparar Apresentação
+
+* **Descrição**: A equipe prepara a apresentação, de acordo com as tarefas definidas.
+* **_Checklist_**:
+	1. As tarefas definidas foram realizadas?
+	1. O arquivo de apresentação foi feito?
+* **Responsável**: [Equipe](#72-equipe)
+* **Pré-Condições**: Foi organizado a apresentação
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o), insumos para a preparação da apresentação
+* **Artefatos de Saída**: [Apresentação](#810-apresenta%C3%A7%C3%A3o)
+* **Pós-Condições**: Iniciar atividade [Apresentar Evolução do Projeto](#63-atividade-apresentar-evolu%C3%A7%C3%A3o-do-projeto)
+* **Referências**: [Projeto Modelo - Apresentação](#PM)
 
 ### 6.3 Atividade: Apresentar Evolução do Projeto
 
+* **Descrição**: A equipe apresenta a evolução do projeto.
+* **_Checklist_**:
+	1. A apresentação foi realizada?
+* **Responsável**: [Equipe](#72-equipe)
+* **Pré-Condições**: Foi preparado a apresentação
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o), [Apresentação](#810-apresenta%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Apresentação](#810-apresenta%C3%A7%C3%A3o)
+* **Pós-Condições**: Iniciar atividade [Sumarizar _Feedbacks_](#64-atividade-sumarizar-feedbacks)
+* **Referências**: [Projeto Modelo - Apresentação](#PM)
+
 ### 6.4 Atividade: Sumarizar _Feedbacks_
+
+* **Descrição**: Os _feedbacks_ são sumarizados e utilizados de acordo com o definido no projeto corrente.
+* **_Checklist_**:
+	1. Os _feedbacks_ foram registrados?
+	1. A equipe levantou ações para contemplar os _feedbacks_?
+* **Responsável**: [Equipe](#72-equipe)
+* **Pré-Condições**: Foi apresentado a evolução do projeto
+* **Artefatos de Entrada**: [Guia de Gerência de Qualidade](#81-guia-de-ger%C3%AAncia-de-qualidade), [Itens de Configuração](#85-itens-de-configura%C3%A7%C3%A3o), [Apresentação](#810-apresenta%C3%A7%C3%A3o)
+* **Artefatos de Saída**: [Feedbacks](#811-feedbacks)
+* **Pós-Condições**: Encerrar processo de apresentação
+* **Referências**: [Projeto Modelo - _Feedbacks_](#PM)
 
 ## 7. Papéis
 
 ### 7.1 Gerente de Qualidade
 
+Responsável por definir e manter o guia de gerência de qualidade do projeto. Suas atribuições incluem:
+* Garantir que o guia seja utilizado corretamente;
+* Garantir que o guia satisfaça o projeto;
+* Garantir que os requisitos evoluam corretamente;
+* Garantir que o código-fonte evolua corretamente;
+* Inspecionar o projeto de modo a garantir a qualidade do mesmo.
+
 ### 7.2 Equipe
+
+Integrantes do projeto que participam ativamente no processo **Doc&Code**. Suas atribuições incluem:
+* Apoiar o Gerente de Qualidade;
+* Garantir que o guia satisfaça o projeto;
+* Manter requisitos;
+* Manter código-fonte;
+* Apresentar evolução do projeto.
 
 ## 8. Artefatos
 
 ### 8.1 Guia de Gerência de Qualidade
 
+Conjunto de normas, diretrizes, tutoriais e instruções que são utilizadas para organizar a equipe e o projeto para a execução do **Doc&Code**.
+
+* [Exemplo](#PM)
+
 ### 8.2 Metas do Projeto
+
+Requisitos essenciais de qualidade do projeto. Podem ser definidos durante o processo **Doc&Code** ou extraídos de alguma atividade do processo corrente do projeto.
+
+* [Exemplo](#PM)
 
 ### 8.3 Metas da Iteração
 
+Requisitos essenciais de qualidade específicos da iteração. Podem ser definidos durante o processo **Doc&Code** ou extraídos de alguma atividade do processo corrente do projeto.
+
+* [Exemplo](#PM)
+
 ### 8.4 Quadro de Responsabilidades
+
+Formalização dos papéis de cada integrante da equipe. Pode ser criado exclusivamente para uso no processo **Doc&Code** ou em conformidade com o processo corrente do projeto.
+
+* [Exemplo](#PM)
 
 ### 8.5 Itens de Configuração
 
+_Baselines_. Itens que definem um estado comum no projeto. Incluem:
+* Código-Fonte;
+* Requisitos;
+* Documentos;
+* Manuais;
+* Identidade Visual;
+* Organização do Projeto;
+* Outros.
+
+* [Exemplo](#PM)
+
 ### 8.6 Guia Dojô de Doc&Code
+
+Descrição de como deve ser realizado o Dojô de aprendizagem do processo **Doc&Code** no projeto.
+
+* [Exemplo](#PM)
 
 ### 8.7 Requisitos
 
+Descrição motriz de características, comportamentos e restrições do produto/sistema que será ou está sendo desenvolvido no projeto. Tal descrição é feita baseado na metodologia utilizada no projeto, e deve ser mantido de acordo com as restrições da ferramenta de rastreio.
+
+* [Exemplo](#PM)
+
 ### 8.8 Código-Fonte
+
+Arquivos do produto/sistema que está sendo desenvolvido no projeto e seus respectivos estados (_commits_). Deve ser mantido em um sistema de controle de versão.
+
+* [Exemplo](#PM)
 
 ### 8.9 Evolução de Requisitos
 
+Documentos criados pela ferramenta de rastreio com a evolução do código-fonte contemplado por cada requisito.
+
+* [Exemplo](#PM)
+
 ### 8.10 Apresentação
 
+Arquivo criado com o objetivo de ser utilizado como apoio durante a apresentação da evolução do projeto. Pode ser, por exemplo, um `PDF`, _slides_ ou uma página na _web_.
+
+* [Exemplo](#PM)
+
 ### 8.11 _Feedbacks_
+
+Registro de críticas que ocorreram após a apresentação da evolução do projeto. Tais críticas devem promover ações de correção, melhoria ou parabenizações, de acordo com a metodologia corrente do projeto.
+
+* [Exemplo](#PM)
